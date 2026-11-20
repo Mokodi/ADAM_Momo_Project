@@ -4,12 +4,9 @@ extends CanvasLayer
 #ATTENTION: si on change_scene_to_file -> est ce qu'on a besoin d'unready la var First_Level?
 @onready var First_Level = preload("res://Level/level.tscn")
 
-
 #Comme dans le main menu, on créé la fonction qui va jouer le son quand on appuie sur le bouton
 func sound_button() -> void:
 	clicksound.play()
-
-
 
 #Renvoie vers le menu principal
 func _on_main_menu_button_down() -> void:

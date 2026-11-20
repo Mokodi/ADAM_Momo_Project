@@ -5,10 +5,6 @@ extends Control
 @onready var Credits = preload("res://Menus/Credits/credits.tscn")
 
 
-
-
-
-
 #Singal/Définition d'une fonction qui appelle le son quand on clique sur le bouton
 func sound_button() -> void:
 	clicksound.play()
