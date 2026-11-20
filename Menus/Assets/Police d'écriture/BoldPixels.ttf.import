@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://dfnseb68ml68x"
-path="res://.godot/imported/BoldPixels.ttf-6b84f38a69a2c233f041be7dbd2dbe5c.fontdata"
+path="res://.godot/imported/BoldPixels.ttf-69db7a3f9251f3752c08d56d94acba66.fontdata"
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Police d'écriture/BoldPixels.ttf"
-dest_files=["res://.godot/imported/BoldPixels.ttf-6b84f38a69a2c233f041be7dbd2dbe5c.fontdata"]
+source_file="res://Menus/Assets/Police d'écriture/BoldPixels.ttf"
+dest_files=["res://.godot/imported/BoldPixels.ttf-69db7a3f9251f3752c08d56d94acba66.fontdata"]
 
 [params]
 

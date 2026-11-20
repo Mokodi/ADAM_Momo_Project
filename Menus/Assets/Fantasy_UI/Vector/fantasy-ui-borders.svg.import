@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b7r8ol7msuxyl"
-path="res://.godot/imported/fantasy-ui-borders.svg-b151aee7bd3631ea5c7739edaa3dd52d.ctex"
+path="res://.godot/imported/fantasy-ui-borders.svg-0fb7d13c8d982ad0a06644993de72463.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/Vector/fantasy-ui-borders.svg"
-dest_files=["res://.godot/imported/fantasy-ui-borders.svg-b151aee7bd3631ea5c7739edaa3dd52d.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/Vector/fantasy-ui-borders.svg"
+dest_files=["res://.godot/imported/fantasy-ui-borders.svg-0fb7d13c8d982ad0a06644993de72463.ctex"]
 
 [params]
 

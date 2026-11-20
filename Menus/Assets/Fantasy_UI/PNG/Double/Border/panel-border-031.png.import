@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://wyf7ip05ruck"
-path="res://.godot/imported/panel-border-031.png-37e5c9355421f3171b1039024085c088.ctex"
+path="res://.godot/imported/panel-border-031.png-3a53cfe393d82d65462fc9fb4e349471.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/PNG/Double/Border/panel-border-031.png"
-dest_files=["res://.godot/imported/panel-border-031.png-37e5c9355421f3171b1039024085c088.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/PNG/Double/Border/panel-border-031.png"
+dest_files=["res://.godot/imported/panel-border-031.png-3a53cfe393d82d65462fc9fb4e349471.ctex"]
 
 [params]
 

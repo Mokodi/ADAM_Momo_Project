@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cm4lgr5hgnm2r"
-path="res://.godot/imported/divider-000.png-8b3f9253ce86431b4562bddbab3094a0.ctex"
+path="res://.godot/imported/divider-000.png-8d47a91277ccde0d7ba508dbcd6f34bf.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/PNG/Default/Divider/divider-000.png"
-dest_files=["res://.godot/imported/divider-000.png-8b3f9253ce86431b4562bddbab3094a0.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/PNG/Default/Divider/divider-000.png"
+dest_files=["res://.godot/imported/divider-000.png-8d47a91277ccde0d7ba508dbcd6f34bf.ctex"]
 
 [params]
 

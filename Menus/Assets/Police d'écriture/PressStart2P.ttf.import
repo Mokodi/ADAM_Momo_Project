@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://jn80nwbaf5xh"
-path="res://.godot/imported/PressStart2P.ttf-a0d4cedc163e00e3fc6c9ba6e1074181.fontdata"
+path="res://.godot/imported/PressStart2P.ttf-4fc29b2fdd2b6dc8de424b92f402ccb3.fontdata"
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Police d'écriture/PressStart2P.ttf"
-dest_files=["res://.godot/imported/PressStart2P.ttf-a0d4cedc163e00e3fc6c9ba6e1074181.fontdata"]
+source_file="res://Menus/Assets/Police d'écriture/PressStart2P.ttf"
+dest_files=["res://.godot/imported/PressStart2P.ttf-4fc29b2fdd2b6dc8de424b92f402ccb3.fontdata"]
 
 [params]
 

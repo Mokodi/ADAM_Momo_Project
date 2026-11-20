@@ -3,12 +3,12 @@
 importer="oggvorbisstr"
 type="AudioStreamOggVorbis"
 uid="uid://ojg1wa8b46aw"
-path="res://.godot/imported/Clicksound.ogg-ce91138adcb38f2fae62cdf7c6785fa0.oggvorbisstr"
+path="res://.godot/imported/Clicksound.ogg-27030af086ba01f6f8e13b7cbdd29070.oggvorbisstr"
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Clicksound.ogg"
-dest_files=["res://.godot/imported/Clicksound.ogg-ce91138adcb38f2fae62cdf7c6785fa0.oggvorbisstr"]
+source_file="res://Menus/Assets/Clicksound.ogg"
+dest_files=["res://.godot/imported/Clicksound.ogg-27030af086ba01f6f8e13b7cbdd29070.oggvorbisstr"]
 
 [params]
 

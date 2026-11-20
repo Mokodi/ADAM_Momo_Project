@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sesapagq6ex5"
-path="res://.godot/imported/panel-006.png-ae8c4b8a654ec2001f9840b582437213.ctex"
+path="res://.godot/imported/panel-006.png-9b395a01ec0bb89241e786d21a753d5b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/PNG/Default/Panel/panel-006.png"
-dest_files=["res://.godot/imported/panel-006.png-ae8c4b8a654ec2001f9840b582437213.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/PNG/Default/Panel/panel-006.png"
+dest_files=["res://.godot/imported/panel-006.png-9b395a01ec0bb89241e786d21a753d5b.ctex"]
 
 [params]
 

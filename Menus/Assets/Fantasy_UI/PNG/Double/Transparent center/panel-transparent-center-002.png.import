@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cr8u7vocfc8x7"
-path="res://.godot/imported/panel-transparent-center-002.png-f86332221779b999d81ee9b78136acea.ctex"
+path="res://.godot/imported/panel-transparent-center-002.png-9831e563b46c0f7681c6012d123c1541.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/PNG/Double/Transparent center/panel-transparent-center-002.png"
-dest_files=["res://.godot/imported/panel-transparent-center-002.png-f86332221779b999d81ee9b78136acea.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/PNG/Double/Transparent center/panel-transparent-center-002.png"
+dest_files=["res://.godot/imported/panel-transparent-center-002.png-9831e563b46c0f7681c6012d123c1541.ctex"]
 
 [params]
 

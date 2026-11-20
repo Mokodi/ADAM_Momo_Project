@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3odad8yd63h5"
-path="res://.godot/imported/deathscreen.png-975814d8145a1b0cc2d6233933b04938.ctex"
+path="res://.godot/imported/deathscreen.png-3441408dbba9055b4916fee80c29262d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Pixelart/deathscreen.png"
-dest_files=["res://.godot/imported/deathscreen.png-975814d8145a1b0cc2d6233933b04938.ctex"]
+source_file="res://Menus/Assets/Pixelart/deathscreen.png"
+dest_files=["res://.godot/imported/deathscreen.png-3441408dbba9055b4916fee80c29262d.ctex"]
 
 [params]
 

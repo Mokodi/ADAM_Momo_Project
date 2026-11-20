@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bnoe2rbqo6vxa"
-path="res://.godot/imported/divider-fade-004.png-f311d59ff4ebe8d8fbba0cc849b56c64.ctex"
+path="res://.godot/imported/divider-fade-004.png-138786ff09599f961a9b36e5bf3b6f84.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Godot/Menus/Assets/Fantasy_UI/PNG/Double/Divider Fade/divider-fade-004.png"
-dest_files=["res://.godot/imported/divider-fade-004.png-f311d59ff4ebe8d8fbba0cc849b56c64.ctex"]
+source_file="res://Menus/Assets/Fantasy_UI/PNG/Double/Divider Fade/divider-fade-004.png"
+dest_files=["res://.godot/imported/divider-fade-004.png-138786ff09599f961a9b36e5bf3b6f84.ctex"]
 
 [params]
 
