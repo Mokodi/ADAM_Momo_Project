@@ -1,0 +1,106 @@
+[gd_scene format=3 uid="uid://bx2d4uijbubvx"]
+
+[ext_resource type="Script" uid="uid://dpra7axjka2ka" path="res://Menus/MainMenu/main_menu.gd" id="1_y4ryc"]
+[ext_resource type="Texture2D" uid="uid://cxg8kt3018tmn" path="res://Menus/Assets/Pixelart/main menu.png" id="2_y4ryc"]
+[ext_resource type="FontFile" uid="uid://dfnseb68ml68x" path="res://Menus/Assets/Police d'écriture/BoldPixels.ttf" id="3_lkur8"]
+[ext_resource type="AudioStream" uid="uid://ojg1wa8b46aw" path="res://Menus/Assets/Clicksound.ogg" id="4_o0cfa"]
+
+[sub_resource type="StyleBoxEmpty" id="StyleBoxEmpty_7mufd"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_g4v7s"]
+line_spacing = 3.35
+font = ExtResource("3_lkur8")
+font_size = 66
+
+[node name="Main Menu" type="Control" unique_id=875884920]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_y4ryc")
+
+[node name="Fond" type="TextureRect" parent="." unique_id=179103306]
+layout_mode = 1
+anchors_preset = 13
+anchor_left = 0.5
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -600.0
+offset_right = 600.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_y4ryc")
+
+[node name="Titre" type="Label" parent="." unique_id=253566376]
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -215.0
+offset_top = 67.0
+offset_right = 216.0
+offset_bottom = 131.0
+grow_horizontal = 2
+offset_transform_enabled = true
+theme_override_fonts/font = ExtResource("3_lkur8")
+theme_override_font_sizes/font_size = 300
+theme_override_styles/normal = SubResource("StyleBoxEmpty_7mufd")
+text = "Main Menu"
+label_settings = SubResource("LabelSettings_g4v7s")
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=899683668]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -150.0
+offset_top = -66.5
+offset_right = 150.0
+offset_bottom = 66.5
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 20
+
+[node name="Start" type="Button" parent="VBoxContainer" unique_id=729397246]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_lkur8")
+theme_override_font_sizes/font_size = 35
+text = "Start
+"
+
+[node name="Credits" type="Button" parent="VBoxContainer" unique_id=791297031]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_lkur8")
+theme_override_font_sizes/font_size = 35
+text = "Credits
+"
+
+[node name="Quit" type="Button" parent="VBoxContainer" unique_id=2007934332]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_lkur8")
+theme_override_font_sizes/font_size = 35
+text = "Quit
+"
+
+[node name="Clicksound" type="AudioStreamPlayer" parent="." unique_id=1060145449]
+stream = ExtResource("4_o0cfa")
+volume_db = -8.788
+
+[node name="LinkCredit" type="LinkButton" parent="." unique_id=185255324]
+layout_mode = 0
+offset_left = 940.0
+offset_top = 608.0
+offset_right = 1133.0
+offset_bottom = 648.0
+text = "Credit: @P64's on Pixilart"
+uri = "https://www.pixilart.com/p64"
+
+[connection signal="button_down" from="VBoxContainer/Start" to="." method="_on_start_button_down"]
+[connection signal="button_down" from="VBoxContainer/Credits" to="." method="_on_credits_button_down"]
+[connection signal="button_down" from="VBoxContainer/Quit" to="." method="_on_quit_button_down"]
