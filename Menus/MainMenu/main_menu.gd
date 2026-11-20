@@ -7,19 +7,13 @@ extends Control
 
 
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(delta: float) -> void:
-	pass
 
 #Singal/Définition d'une fonction qui appelle le son quand on clique sur le bouton
 func sound_button() -> void:
 	clicksound.play()
 
-#Dans les trois fonctions qui suivent, on créé un timer et on dit au jeu d'attendre une seconde (1) avant de lancer le jeu.
+#Dans les trois fonctions qui suivent, on crée un timer et on dit au jeu d'attendre une seconde (1) avant de lancer le jeu.
 #Le but est de ne pas charger trop vite le jeu. Sinon, le changement après le son était trop brusque.
 
 #Renvoi vers la scène de jeu
