@@ -1,0 +1,53 @@
+[gd_scene format=3 uid="uid://clgfnrklks2hy"]
+
+[ext_resource type="Script" uid="uid://2xs48dbyxxvq" path="res://Menus/Pause/pause_menu.gd" id="1_nfgic"]
+[ext_resource type="FontFile" uid="uid://dfnseb68ml68x" path="res://Menus/Assets/Police d'écriture/BoldPixels.ttf" id="2_4ioa3"]
+[ext_resource type="AudioStream" uid="uid://ojg1wa8b46aw" path="res://Menus/Assets/Clicksound.ogg" id="3_1a6gg"]
+
+[node name="Pause Menu" type="CanvasLayer" unique_id=681596542]
+script = ExtResource("1_nfgic")
+
+[node name="Panel" type="Panel" parent="." unique_id=2043311440]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="Label" type="Label" parent="." unique_id=88388287]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -58.0
+offset_top = -90.0
+offset_right = 58.0
+offset_bottom = -45.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_4ioa3")
+theme_override_font_sizes/font_size = 50
+text = "Pause"
+horizontal_alignment = 1
+
+[node name="Main Menu" type="Button" parent="." unique_id=56299118]
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -76.0
+offset_top = -2.0
+offset_right = 77.0
+offset_bottom = 38.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_fonts/font = ExtResource("2_4ioa3")
+theme_override_font_sizes/font_size = 35
+text = "Main Menu"
+
+[node name="Clicksound" type="AudioStreamPlayer" parent="." unique_id=968597974]
+stream = ExtResource("3_1a6gg")
+
+[connection signal="button_down" from="Main Menu" to="." method="_on_main_menu_button_down"]

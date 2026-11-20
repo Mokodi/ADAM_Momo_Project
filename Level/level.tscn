@@ -1,0 +1,9 @@
+[gd_scene format=3 uid="uid://4kcjdfe61wqm"]
+
+[ext_resource type="PackedScene" uid="uid://clgfnrklks2hy" path="res://Menus/Pause/pause_menu.tscn" id="1_o6mkr"]
+
+[node name="Level" type="Node2D" unique_id=397194078]
+
+[node name="Pause Menu" parent="." unique_id=681596542 instance=ExtResource("1_o6mkr")]
+process_mode = 3
+visible = false

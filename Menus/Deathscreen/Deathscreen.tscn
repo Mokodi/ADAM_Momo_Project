@@ -1,0 +1,63 @@
+[gd_scene format=3 uid="uid://51te5unsl30a"]
+
+[ext_resource type="Script" uid="uid://dhvd64s8x5d4w" path="res://Menus/Deathscreen/deathscreen.gd" id="1_utlq7"]
+[ext_resource type="Texture2D" uid="uid://d3odad8yd63h5" path="res://Menus/Assets/Pixelart/deathscreen.png" id="2_m5ajk"]
+[ext_resource type="FontFile" uid="uid://dfnseb68ml68x" path="res://Menus/Assets/Police d'écriture/BoldPixels.ttf" id="3_ajwj4"]
+[ext_resource type="AudioStream" uid="uid://ojg1wa8b46aw" path="res://Menus/Assets/Clicksound.ogg" id="4_uhfyd"]
+
+[node name="CanvasLayer" type="CanvasLayer" unique_id=2146223229]
+script = ExtResource("1_utlq7")
+
+[node name="CanvasModulate" type="ColorRect" parent="." unique_id=1629199262]
+modulate = Color(3.003, 3.003, 3.003, 1)
+offset_right = 1152.0
+offset_bottom = 648.0
+color = Color(0, 0, 0, 0.62352943)
+
+[node name="Deathscreen" type="TextureRect" parent="." unique_id=1816617110]
+offset_left = 320.0
+offset_top = -2.0
+offset_right = 897.0
+offset_bottom = 769.0
+scale = Vector2(0.85, 0.85)
+size_flags_horizontal = 4
+size_flags_vertical = 4
+texture = ExtResource("2_m5ajk")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="." unique_id=1825436368]
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_top = -20.0
+offset_bottom = 20.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/separation = 700
+alignment = 1
+
+[node name="Main Menu" type="Button" parent="HBoxContainer" unique_id=844636235]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ajwj4")
+theme_override_font_sizes/font_size = 35
+text = "Main Menu"
+
+[node name="Retry" type="Button" parent="HBoxContainer" unique_id=1898928439]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("3_ajwj4")
+theme_override_font_sizes/font_size = 35
+text = "Retry"
+
+[node name="LinkCredit2" type="LinkButton" parent="." unique_id=255380412]
+offset_left = 918.0
+offset_top = 606.0
+offset_right = 1138.0
+offset_bottom = 646.0
+text = "Credit: @Reedling on Pixilart"
+uri = "https://www.pixilart.com/reedling"
+
+[node name="Clicksound" type="AudioStreamPlayer" parent="." unique_id=1283459913]
+stream = ExtResource("4_uhfyd")
+
+[connection signal="button_down" from="HBoxContainer/Main Menu" to="." method="_on_main_menu_button_down"]
+[connection signal="button_down" from="HBoxContainer/Retry" to="." method="_on_retry_button_down"]
