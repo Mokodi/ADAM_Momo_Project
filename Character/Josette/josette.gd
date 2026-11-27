@@ -1,4 +1,6 @@
 extends CharacterBody2D
+@onready var Josette: CharacterBody2D = $"."
+
 
 # Pour le déplacement:
 const SPEED = 300.0
