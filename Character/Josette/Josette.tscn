@@ -6,7 +6,8 @@
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 height = 62.0
 
-[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1029080438]
+[node name="N_Josette" type="CharacterBody2D" unique_id=1029080438]
+scale = Vector2(2, 2)
 script = ExtResource("1_kikfj")
 
 [node name="S_Josette" type="Sprite2D" parent="." unique_id=1210545458]
@@ -18,3 +19,7 @@ texture = ExtResource("1_0vgue")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1322967809]
 position = Vector2(0, -1)
 shape = SubResource("CapsuleShape2D_g4v7s")
+
+[node name="Shooter_point" type="Marker2D" parent="." unique_id=93836806]
+unique_name_in_owner = true
+position = Vector2(12.5, -9)
