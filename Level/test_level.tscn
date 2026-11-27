@@ -8,6 +8,7 @@
 [ext_resource type="Texture2D" uid="uid://j8x5hacfgsmn" path="res://Level/Asset/DarkForest/env_mon.png" id="6_lofo3"]
 [ext_resource type="Texture2D" uid="uid://ckayapbuih461" path="res://Level/Asset/DarkForest/wood_env.png" id="7_6yxv4"]
 [ext_resource type="Texture2D" uid="uid://bruf6emq01n63" path="res://Level/Asset/Swamp Asset/4 Animated objects/Flag.png" id="8_g1ltl"]
+[ext_resource type="PackedScene" uid="uid://ukqo836dagpk" path="res://Character/Josette/Pouvoir/Jump/set_up_jump.tscn" id="10_jdv0y"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e8hb2"]
@@ -4619,4 +4620,10 @@ sprite_frames = SubResource("SpriteFrames_yf5fn")
 frame_progress = 0.44917145
 
 [node name="N_Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
-scale = Vector2(2, 2)
+unique_name_in_owner = true
+
+[node name="SetUp_Jump" parent="." unique_id=352091382 instance=ExtResource("10_jdv0y")]
+position = Vector2(-1622, 2596)
+scale = Vector2(2, 1)
+
+[connection signal="body_entered" from="SetUp_Jump" to="SetUp_Jump" method="_on_body_entered"]

@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://ukqo836dagpk"]
+
+[ext_resource type="Script" uid="uid://gap0jbqytp82" path="res://Character/Josette/Pouvoir/Jump/set_up_jump.gd" id="1_m074m"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(456, 37)
+
+[node name="SetUp_Jump" type="Area2D" unique_id=352091382]
+script = ExtResource("1_m074m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=77254466]
+position = Vector2(218, 8.5)
+shape = SubResource("RectangleShape2D_g4v7s")
