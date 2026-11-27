@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://bhposmtgmgh2r"]
+
+[ext_resource type="Texture2D" uid="uid://bply7v03aq6v2" path="res://Character/Josette/Asset body/characterboddy-pixilart.png" id="1_0vgue"]
+[ext_resource type="Script" uid="uid://c434cbmyws0lh" path="res://Character/Josette/josette.gd" id="1_kikfj"]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
+height = 62.0
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=1029080438]
+script = ExtResource("1_kikfj")
+
+[node name="S_Josette" type="Sprite2D" parent="." unique_id=1210545458]
+unique_name_in_owner = true
+texture = ExtResource("1_0vgue")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=65763503]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1322967809]
+position = Vector2(0, -1)
+shape = SubResource("CapsuleShape2D_g4v7s")

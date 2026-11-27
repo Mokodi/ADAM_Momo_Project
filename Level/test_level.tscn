@@ -9,7 +9,7 @@
 [ext_resource type="Texture2D" uid="uid://ckayapbuih461" path="res://Level/Asset/DarkForest/wood_env.png" id="7_6yxv4"]
 [ext_resource type="Texture2D" uid="uid://bruf6emq01n63" path="res://Level/Asset/Swamp Asset/4 Animated objects/Flag.png" id="8_g1ltl"]
 [ext_resource type="Script" uid="uid://d0ojl0y82sp3y" path="res://Level/Character.gd" id="9_jdv0y"]
-[ext_resource type="Texture2D" uid="uid://bnpnby6jo57dw" path="res://Level/Asset/raven-pixilart bis retouche.png" id="10_x4u2r"]
+[ext_resource type="Texture2D" uid="uid://bnpnby6jo57dw" path="res://Character/Corbac/raven-pixilart bis retouche.png" id="10_x4u2r"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_e8hb2"]
 texture = ExtResource("1_jdv0y")
