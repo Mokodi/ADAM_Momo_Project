@@ -13,7 +13,8 @@ var max_jump : int = 1
 var can_double_jump : bool = false
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
-
+@onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
+@onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 
 func _physics_process(delta: float) -> void:
 	if can_double_jump == true :
@@ -39,8 +40,7 @@ func _physics_process(delta: float) -> void:
 			velocity.y = DOUBLE_JUMP_VELOCITY
 			counter_jump +=1
 
-	# Get the input direction and handle the movement/deceleration.
-	# As good practice, you should replace UI actions with custom gameplay actions.
+	# Déplacement du joueur vers la gauche/droite
 	var direction : float = Input.get_axis("Gauche", "Droite")
 	if direction:
 		velocity.x = lerp(velocity.x, direction * SPEED, acceleration) #ajout de lerp() permet un déplacement plus fluide, grâce à une accélération réglable.
@@ -48,5 +48,12 @@ func _physics_process(delta: float) -> void:
 			sprite.flip_h = (direction ==-1)
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-
+	
+	if Input.is_action_just_pressed("Fire"):
+		var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme
+		
+		flammèche.global_position = shooter_point.global_position #Pour que le projectile se crée au niveau du marqueur
+		owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
+	
+	
 	move_and_slide()
