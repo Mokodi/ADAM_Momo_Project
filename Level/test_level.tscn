@@ -4575,7 +4575,7 @@ animations = [{
 "texture": SubResource("AtlasTexture_a25ih")
 }],
 "loop": 1,
-"name": &"default",
+"name": &"banner",
 "speed": 5.0
 }]
 
@@ -4617,7 +4617,7 @@ modulate = Color(0.97415644, 0.50927585, 0.37357494, 1)
 position = Vector2(2923, 23)
 scale = Vector2(3, 3)
 sprite_frames = SubResource("SpriteFrames_yf5fn")
-frame_progress = 0.44917145
+animation = &"banner"
 
 [node name="N_Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
