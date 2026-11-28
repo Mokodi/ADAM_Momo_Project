@@ -56,6 +56,6 @@ func _physics_process(delta: float) -> void:
 		
 		flammèche.global_position = shooter_point.global_position #Pour que le projectile se crée au niveau du marqueur
 		owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
-	
+		
 	
 	move_and_slide()
