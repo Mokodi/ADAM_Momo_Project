@@ -52,9 +52,10 @@ func _physics_process(delta: float) -> void:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
 	
 	if Input.is_action_just_pressed("Fire"):
-		var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme
+		var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme 
+		flammèche.global_position = shooter_point.global_position  #Pour que le projectile se crée au niveau du marqueur
 		
-		flammèche.global_position = shooter_point.global_position #Pour que le projectile se crée au niveau du marqueur
+		#flammèche.direction = -1 if sprite.flip_h else 1 --> Ca fonctionne mais merci chat gpt. On va essayez autre chose
 		owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 		
 	

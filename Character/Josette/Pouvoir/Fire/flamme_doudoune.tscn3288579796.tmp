@@ -1,0 +1,88 @@
+[gd_scene format=3 uid="uid://c4tv0s0gvqmj"]
+
+[ext_resource type="Script" uid="uid://cmaiuoj1nt5s5" path="res://Character/Josette/Pouvoir/Fire/flamme_doudoune.gd" id="1_e7vq8"]
+[ext_resource type="Texture2D" uid="uid://dutf5l2ja4aau" path="res://Character/Josette/Pouvoir/Fire/Group 6 - 4.png" id="2_6ofjj"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_d3owc"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uxibe"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_ggycx"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8sc8t"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_8kd7n"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_p0jo3"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2l05t"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_iavlr"]
+atlas = ExtResource("2_6ofjj")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_g4v7s"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_d3owc")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uxibe")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_ggycx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8sc8t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_8kd7n")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_p0jo3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2l05t")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_iavlr")
+}],
+"loop": 1,
+"name": &"Anim_flamme",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yf5fn"]
+radius = 8.0
+height = 20.0
+
+[node name="Flamme Doudoune" type="Area2D" unique_id=222209483]
+script = ExtResource("1_e7vq8")
+
+[node name="Flamme" type="AnimatedSprite2D" parent="." unique_id=1323133467]
+unique_name_in_owner = true
+rotation = 4.712389
+sprite_frames = SubResource("SpriteFrames_g4v7s")
+animation = &"Anim_flamme"
+frame = 5
+frame_progress = 0.3464555
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=100214928]
+position = Vector2(12, 0)
+rotation = 4.712389
+shape = SubResource("CapsuleShape2D_yf5fn")
