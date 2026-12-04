@@ -9,12 +9,13 @@
 [ext_resource type="PackedScene" uid="uid://qy6bvm0g2467" path="res://Level/test_level.tscn" id="7_moku3"]
 
 [node name="Parallax" type="Node2D" unique_id=1942337630]
-position = Vector2(150, 168)
+position = Vector2(-148, -6)
 
 [node name="Background" type="Parallax2D" parent="." unique_id=1019313139]
 scroll_scale = Vector2(0, 0)
-scroll_offset = Vector2(-150, -150)
+scroll_offset = Vector2(0, -387)
 repeat_times = 3
+ignore_camera_scroll = true
 
 [node name="Sky" type="Parallax2D" parent="Background" unique_id=182784598]
 scroll_scale = Vector2(0, 0)
@@ -64,8 +65,9 @@ texture = ExtResource("5_o7fwd")
 
 [node name="NearTrees" type="Parallax2D" parent="Background" unique_id=1113104397]
 scroll_scale = Vector2(0.45, 0)
+scroll_offset = Vector2(0, 100)
 repeat_size = Vector2(320, 0)
-repeat_times = 3
+repeat_times = 8
 
 [node name="NearTrees" type="Sprite2D" parent="Background/NearTrees" unique_id=1440310525]
 position = Vector2(574, 422.00003)
@@ -73,3 +75,5 @@ scale = Vector2(3.6437502, 3.6166668)
 texture = ExtResource("6_ec6v2")
 
 [node name="Tilemap" parent="." unique_id=1257542628 instance=ExtResource("7_moku3")]
+visible = false
+position = Vector2(579, 321)
