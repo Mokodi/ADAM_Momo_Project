@@ -4621,6 +4621,7 @@ animation = &"banner"
 
 [node name="N_Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
+acceleration = 0.5
 
 [node name="SetUp_Jump" parent="." unique_id=352091382 instance=ExtResource("10_jdv0y")]
 position = Vector2(-1622, 2596)
