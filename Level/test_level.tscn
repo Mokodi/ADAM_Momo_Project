@@ -11,6 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://ukqo836dagpk" path="res://Character/Josette/Pouvoir/Jump/set_up_jump.tscn" id="10_jdv0y"]
 [ext_resource type="PackedScene" uid="uid://bp8rfw07yifhh" path="res://Parallax/parallax.tscn" id="10_s3d3a"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
+[ext_resource type="Script" uid="uid://dar74rwa0l7ej" path="res://SetUp_Powers.gd" id="12_l1fke"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6emce"]
 atlas = ExtResource("8_g1ltl")
@@ -4580,6 +4581,9 @@ texture = ExtResource("7_6yxv4")
 [sub_resource type="TileSet" id="TileSet_p1u0y"]
 sources/0 = SubResource("TileSetAtlasSource_ga11v")
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_g4v7s"]
+size = Vector2(135.5, 20)
+
 [node name="Test" type="Node2D" unique_id=1257542628]
 
 [node name="Parallax" parent="." unique_id=1942337630 instance=ExtResource("10_s3d3a")]
@@ -4643,5 +4647,14 @@ unique_name_in_owner = true
 z_index = 1
 position = Vector2(-211, -279)
 acceleration = 0.5
+
+[node name="SetUpPower" type="Area2D" parent="." unique_id=1134914418]
+position = Vector2(-211, -279)
+scale = Vector2(2, 2)
+script = ExtResource("12_l1fke")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="SetUpPower" unique_id=435315619]
+position = Vector2(-205.5, 179.5)
+shape = SubResource("RectangleShape2D_g4v7s")
 
 [connection signal="body_entered" from="SetUp_Jump" to="SetUp_Jump" method="_on_body_entered"]
