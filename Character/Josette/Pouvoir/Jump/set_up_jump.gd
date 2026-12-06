@@ -1,5 +1,5 @@
 extends Area2D
-@onready var n_josette: CharacterBody2D = %N_Josette
+@onready var josette: CharacterBody2D = %Josette
 
 
 
@@ -14,8 +14,10 @@ func _process(delta: float) -> void:
 	
 	
 func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée le joueur et la zone pour accorder le pouvoir du double saut
-	#if body.name == "N_Josette":
+	if body.name == "Josette":
 		#print("Josette est dans la place")
-	if "can_double_jump" in body:
-		body.can_double_jump = true
-		queue_free()
+		if "can_double_jump" in body:
+			body.can_double_jump = true
+			queue_free()
+		
+	

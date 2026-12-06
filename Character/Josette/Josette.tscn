@@ -12,14 +12,16 @@ script = ExtResource("1_kikfj")
 
 [node name="S_Josette" type="Sprite2D" parent="." unique_id=1210545458]
 unique_name_in_owner = true
+position = Vector2(280, 152)
 texture = ExtResource("1_0vgue")
 
-[node name="Camera2D" type="Camera2D" parent="." unique_id=65763503]
+[node name="Shooter_point" type="Marker2D" parent="S_Josette" unique_id=93836806]
+unique_name_in_owner = true
+position = Vector2(11, -9)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1322967809]
-position = Vector2(0, -1)
+position = Vector2(281, 150.5)
 shape = SubResource("CapsuleShape2D_g4v7s")
 
-[node name="Shooter_point" type="Marker2D" parent="." unique_id=93836806]
-unique_name_in_owner = true
-position = Vector2(12.5, -9)
+[node name="Camera2D" type="Camera2D" parent="." unique_id=1578871607]
+position = Vector2(289, 75.5)

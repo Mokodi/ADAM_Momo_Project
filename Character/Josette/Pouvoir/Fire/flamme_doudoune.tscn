@@ -73,7 +73,6 @@ height = 20.0
 
 [node name="Flamme Doudoune" type="Area2D" unique_id=222209483]
 script = ExtResource("1_e7vq8")
-speed = null
 
 [node name="Flamme" type="AnimatedSprite2D" parent="." unique_id=1323133467]
 unique_name_in_owner = true
