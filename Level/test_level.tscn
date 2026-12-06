@@ -4641,7 +4641,7 @@ tile_set = SubResource("TileSet_p1u0y")
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(-205, -392)
+position = Vector2(-211, -279)
 acceleration = 0.5
 
 [connection signal="body_entered" from="SetUp_Jump" to="SetUp_Jump" method="_on_body_entered"]

@@ -5,15 +5,17 @@ extends Node
 #(1) jouer l'animation de mort
 #(2) permettre l'acquisition du pouvoir 
 #(3) afficher le pouvoir à l'écran pour le reste du jeu
+ 
 
-func death_anim : #(1)
-	
-	
-func get_power : #(2)
-	
-	
-func show_power: #(3)
-
+func death_anim() : #(1)
+	print("animation de mort")
+	#ne pas oublier await
+func get_power(joueur: CharacterBody2D, nom_pouvoir: String) : #(2)
+	print ("le joueur obtient le pouvoir")
+	 # await?
+func show_power(): #(3)
+	print("pouvoir dans le hud")
+	# supprimer les fonctions? faire qu'elles ne se répète pas // queue free? quid?
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	pass # Replace with function body.
