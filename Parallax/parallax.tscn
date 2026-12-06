@@ -6,74 +6,65 @@
 [ext_resource type="Texture2D" uid="uid://dmy3x1bu68l3s" path="res://Parallax/hight/far-trees.png" id="4_ec6v2"]
 [ext_resource type="Texture2D" uid="uid://dcmv4vevc0mtm" path="res://Parallax/hight/myst.png" id="5_o7fwd"]
 [ext_resource type="Texture2D" uid="uid://e3deqispqxei" path="res://Parallax/hight/near-trees.png" id="6_ec6v2"]
-[ext_resource type="PackedScene" uid="uid://qy6bvm0g2467" path="res://Level/test_level.tscn" id="7_moku3"]
 
-[node name="Parallax" type="Node2D" unique_id=1942337630]
-position = Vector2(-148, -6)
+[node name="Parallax" type="Node2D" unique_id=1792227918]
+metadata/_edit_horizontal_guides_ = [0.0]
 
 [node name="Background" type="Parallax2D" parent="." unique_id=1019313139]
+scale = Vector2(3, 3)
 scroll_scale = Vector2(0, 0)
-scroll_offset = Vector2(0, -387)
-repeat_times = 3
+repeat_size = Vector2(320, 0)
+repeat_times = 4
+
+[node name="Sky" type="Parallax2D" parent="Background" unique_id=2010609028]
+scroll_scale = Vector2(0, 0)
 ignore_camera_scroll = true
 
-[node name="Sky" type="Parallax2D" parent="Background" unique_id=182784598]
-scroll_scale = Vector2(0, 0)
-
-[node name="Sky" type="Sprite2D" parent="Background/Sky" unique_id=508344681]
-position = Vector2(574, 422.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Sky" unique_id=218699918]
 texture = ExtResource("1_q18ww")
+centered = false
 
-[node name="FarMountain" type="Parallax2D" parent="Background" unique_id=1732238838]
-scroll_scale = Vector2(0, 0)
-repeat_size = Vector2(320, 0)
+[node name="Far Mountains" type="Parallax2D" parent="Background" unique_id=662603989]
+scroll_scale = Vector2(0.1, 0.1)
+follow_viewport = false
+ignore_camera_scroll = true
 
-[node name="FarMountain" type="Sprite2D" parent="Background/FarMountain" unique_id=756630663]
-position = Vector2(574, 422.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Far Mountains" unique_id=1054415533]
 texture = ExtResource("2_th7v5")
+centered = false
 
-[node name="MiddleMountain" type="Parallax2D" parent="Background" unique_id=1514788362]
-scroll_scale = Vector2(0, 0)
-repeat_size = Vector2(320, 0)
+[node name="Middle Mountains" type="Parallax2D" parent="Background" unique_id=1652962933]
+scroll_scale = Vector2(0.15, 0.15)
+follow_viewport = false
+ignore_camera_scroll = true
 
-[node name="MiddleMountain" type="Sprite2D" parent="Background/MiddleMountain" unique_id=1044014428]
-position = Vector2(574, 422.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Middle Mountains" unique_id=520848260]
 texture = ExtResource("3_o7fwd")
+centered = false
 
-[node name="FarTrees" type="Parallax2D" parent="Background" unique_id=2085408408]
-scroll_scale = Vector2(0.25, 0)
-repeat_size = Vector2(320, 0)
-repeat_times = 3
+[node name="Far Trees" type="Parallax2D" parent="Background" unique_id=1991872784]
+scroll_scale = Vector2(0.25, 0.25)
+follow_viewport = false
+ignore_camera_scroll = true
 
-[node name="FarTrees" type="Sprite2D" parent="Background/FarTrees" unique_id=932307071]
-position = Vector2(574, 422.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Far Trees" unique_id=650650602]
 texture = ExtResource("4_ec6v2")
+centered = false
 
-[node name="Myst" type="Parallax2D" parent="Background" unique_id=969936723]
-scroll_scale = Vector2(0.35, 0)
-repeat_size = Vector2(320, 0)
-repeat_times = 3
+[node name="Myst" type="Parallax2D" parent="Background" unique_id=1812910707]
+scroll_scale = Vector2(0.35, 0.35)
+follow_viewport = false
+ignore_camera_scroll = true
 
-[node name="Myst" type="Sprite2D" parent="Background/Myst" unique_id=2130489690]
-position = Vector2(574, 404.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Myst" unique_id=1713423142]
 texture = ExtResource("5_o7fwd")
+centered = false
 
-[node name="NearTrees" type="Parallax2D" parent="Background" unique_id=1113104397]
-scroll_scale = Vector2(0.45, 0)
-scroll_offset = Vector2(0, 100)
-repeat_size = Vector2(320, 0)
-repeat_times = 8
+[node name="Near Trees" type="Parallax2D" parent="Background" unique_id=1231010433]
+scroll_scale = Vector2(0.45, 0.45)
+follow_viewport = false
+ignore_camera_scroll = true
 
-[node name="NearTrees" type="Sprite2D" parent="Background/NearTrees" unique_id=1440310525]
-position = Vector2(574, 422.00003)
-scale = Vector2(3.6437502, 3.6166668)
+[node name="Sprite2D" type="Sprite2D" parent="Background/Near Trees" unique_id=208250465]
 texture = ExtResource("6_ec6v2")
-
-[node name="Tilemap" parent="." unique_id=1257542628 instance=ExtResource("7_moku3")]
-visible = false
-position = Vector2(579, 321)
+centered = false
