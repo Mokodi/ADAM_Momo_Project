@@ -1,6 +1,8 @@
 extends CharacterBody2D
 @onready var Josette: CharacterBody2D = $"."
 
+#Les pouvoirs de mon perso sont activés via la variable
+var powers : Array=[]
 
 # Pour le déplacement:
 const SPEED = 300.0
@@ -12,7 +14,7 @@ const JUMP_VELOCITY = -400.0
 const DOUBLE_JUMP_VELOCITY : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
-var can_double_jump : bool = false
+#var can_double_jump : bool = false
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
@@ -21,8 +23,6 @@ var can_fire : bool = true
 
 
 func _physics_process(delta: float) -> void:
-	if can_double_jump == true :
-		max_jump = 2
 		
 	# Gravité:
 	if not is_on_floor():
@@ -36,6 +36,14 @@ func _physics_process(delta: float) -> void:
 			counter_jump = 1 
 		
 	# conditions pour double jump
+	print(powers.size())
+	for item in powers:
+		print(item.name)
+	var exists = powers.any(func(item) -> bool: return item is Jump)
+	print(exists)
+	if exists:
+	#if can_double_jump == true :
+		max_jump = 2
 	if Input.is_action_just_pressed("Jump") and counter_jump < max_jump:
 		if counter_jump == 0:
 			velocity.y = JUMP_VELOCITY
@@ -59,7 +67,7 @@ func _physics_process(delta: float) -> void:
 			var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme 
 			flammèche.global_position = shooter_point.global_position  #Pour que le projectile se crée au niveau du marqueur
 		
-			#flammèche.direction = -1 if sprite.flip_h else 1 --> Ca fonctionne mais merci chat gpt. On va essayez autre chose
+			#flammèche.direction = -1 if sprite.flip_h else 1 #--> Ca fonctionne mais merci chat gpt. On va essayez autre chose
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 		
 	
