@@ -79,8 +79,8 @@ unique_name_in_owner = true
 rotation = 4.712389
 sprite_frames = SubResource("SpriteFrames_g4v7s")
 animation = &"Anim_flamme"
-frame = 5
-frame_progress = 0.3464555
+frame = 4
+frame_progress = 0.7565226
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=100214928]
 position = Vector2(12, 0)

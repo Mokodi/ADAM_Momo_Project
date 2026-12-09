@@ -11,7 +11,7 @@
 [ext_resource type="PackedScene" uid="uid://ukqo836dagpk" path="res://Character/Josette/Pouvoir/Jump/set_up_jump.tscn" id="10_jdv0y"]
 [ext_resource type="PackedScene" uid="uid://bp8rfw07yifhh" path="res://Parallax/parallax.tscn" id="10_s3d3a"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
-[ext_resource type="Script" uid="uid://dar74rwa0l7ej" path="res://Power/HUD/SetUp_Powers.gd" id="12_l1fke"]
+[ext_resource type="Script" uid="uid://dar74rwa0l7ej" path="res://Character/Josette/Pouvoir/SetUp_Powers.gd" id="12_l1fke"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6emce"]
 atlas = ExtResource("8_g1ltl")
