@@ -1,14 +1,21 @@
 class_name SetUpPowers
 extends Area2D
 
+#Character
 @onready var josette: CharacterBody2D = %Josette
-const FLAMMEDOUDOUNE = preload("uid://laysj0l01cbj")
 @onready var death_animation: AnimatedSprite2D = josette.get_node("AnimatedSprite2D")
-@export var icone : CompressedTexture2D = FLAMMEDOUDOUNE
-#Définir plusieurs index dans un array/enum?
+
+#Pouvoir
+signal pouvoir_activé(actif: bool)
 enum Power {DOUBLE_JUMP, FIRE, GRAVITY, COLDSNAP}
 var power: Power
-signal pouvoir_activé(actif: bool)
+
+#HUD
+const FLAMMEDOUDOUNE = preload("uid://laysj0l01cbj")
+const GRAVITY = preload("uid://dab573dd0htog")
+const ICECOLD = preload("uid://b3dsedjslf4a0")
+const DBL_JUMP = preload("uid://b64m38f5x0dgk")
+var Icone : Array = [FLAMMEDOUDOUNE, GRAVITY, ICECOLD, DBL_JUMP]
 
 #chaque enfant va devoir exécuter 3 comportements, on va donc faire 3 fonctions pour:
 #(1) jouer l'animation de mort

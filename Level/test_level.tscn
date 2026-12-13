@@ -12,6 +12,7 @@
 [ext_resource type="PackedScene" uid="uid://bp8rfw07yifhh" path="res://Parallax/parallax.tscn" id="10_s3d3a"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
 [ext_resource type="Script" uid="uid://dar74rwa0l7ej" path="res://Character/Josette/Pouvoir/SetUp_Powers.gd" id="12_l1fke"]
+[ext_resource type="PackedScene" uid="uid://dxqtp6pii5uv2" path="res://Character/Josette/Pouvoir/HUD/canvas_layer.tscn" id="13_cggew"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6emce"]
 atlas = ExtResource("8_g1ltl")
@@ -4585,6 +4586,8 @@ sources/0 = SubResource("TileSetAtlasSource_ga11v")
 size = Vector2(135.5, 20)
 
 [node name="Test" type="Node2D" unique_id=1257542628]
+
+[node name="HUD" parent="." unique_id=5649159 instance=ExtResource("13_cggew")]
 
 [node name="Parallax" parent="." unique_id=1942337630 instance=ExtResource("10_s3d3a")]
 
