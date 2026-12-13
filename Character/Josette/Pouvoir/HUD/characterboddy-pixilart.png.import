@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://c2s742tf8j8qk"
-path="res://.godot/imported/Idle.png-dee2592fe69e5ef71a964cb88c0fc3f3.ctex"
+uid="uid://bply7v03aq6v2"
+path="res://.godot/imported/characterboddy-pixilart.png-ea5037afc6dbbf99b3d4e95d296bd8e0.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Character/Josette/Pouvoir/Idle.png"
-dest_files=["res://.godot/imported/Idle.png-dee2592fe69e5ef71a964cb88c0fc3f3.ctex"]
+source_file="res://Character/Josette/Pouvoir/HUD/characterboddy-pixilart.png"
+dest_files=["res://.godot/imported/characterboddy-pixilart.png-ea5037afc6dbbf99b3d4e95d296bd8e0.ctex"]
 
 [params]
 

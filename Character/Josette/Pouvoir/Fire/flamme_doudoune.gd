@@ -1,5 +1,7 @@
 extends Area2D
+
 @onready var flamme: AnimatedSprite2D = %Flamme
+
 
 @export var speed: float = 400
 var direction: int = 1

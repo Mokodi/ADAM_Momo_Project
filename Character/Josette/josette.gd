@@ -15,46 +15,64 @@ func change_animation(direction:float):
 			sprite.play("Idle")
 	else:
 		sprite.play("Jump")
-	
+
 # Pour le jump:
-const JUMP_VELOCITY = -400.0
-const DOUBLE_JUMP_VELOCITY : float = -600
+var jump_velocity = -600.0
+var double_jump_velocity : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
 var can_double_jump : bool = false
+func set_double_jump() -> void:
+	can_double_jump = true
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
-@onready var flamme: AnimatedSprite2D = %Flamme
-
+@onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
 var can_fire : bool = true
+func set_can_fire() -> void:
+	can_fire = true
 
-#Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-var can_gravity : bool = false
+# Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
+var can_gravity : bool = true
+var gravity : Vector2 = Vector2(0, 1)
+var touch_floor : bool = true
+func spider_cochon():
+	gravity *= -1
+	up_direction *= -1
+	jump_velocity *= -1
+	double_jump_velocity *=-1
+	touch_floor = false
+func set_can_gravity () -> void:
+	can_gravity = true
+
+# Ice Berk !
+var can_ice : bool = false
+func set_can_ice():
+	can_ice = true
 
 func _physics_process(delta: float) -> void:
 		
 	# Gravité:
 	if not is_on_floor():
-		velocity += get_gravity() * delta
-	
+		velocity += get_gravity() * gravity * delta 
+
 	# Jump
 	if is_on_floor(): #Ajout du counter_jump comme réinitialisation quand on touche le sol
 		counter_jump = 0
 	else: # Ajout else pour éviter le problème d'indicage (si pas de else, un saut se fait gratuitement//le counter reste à 0 au premier saut)
 		if counter_jump == 0:
 			counter_jump = 1 
-		
-	# conditions pour double jump
+
+	# Conditions pour double jump
 	if can_double_jump == true :
 		max_jump = 2
 	if Input.is_action_just_pressed("Jump") and counter_jump < max_jump:
 		if counter_jump == 0:
-			velocity.y = JUMP_VELOCITY
+			velocity.y = jump_velocity
 			counter_jump +=1
 		else:
-			velocity.y = DOUBLE_JUMP_VELOCITY
+			velocity.y = double_jump_velocity
 			counter_jump +=1
 
 	# Déplacement du joueur vers la gauche/droite
@@ -64,21 +82,29 @@ func _physics_process(delta: float) -> void:
 		if direction !=0: #permet de retourner le sprite pour orienter le personnage en fonction de la direction
 			sprite.flip_h = (direction == -1)
 			shooter_point.position.x *= -1
-			
 	else:
 		velocity.x = move_toward(velocity.x, 0, SPEED)
-	
+
 	# FLAMME DOUDOUUUUNE !!!!!!!!
 	if Input.is_action_just_pressed("Fire"):
 		if can_fire == true:
 			var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme 
 			flammèche.global_position = shooter_point.global_position  #Pour que le projectile se crée au niveau du marqueur
 			#if direction < 0 : 
-					#shooter_point.position.x *= 1
-					#flamme.flip_h
+			#		shooter_point.position.x *= 1
+			#		flamme.flip_h
 			#flammèche.direction = -1 if sprite.flip_h else 1 #--> Ca fonctionne mais merci chat gpt. On va essayez autre chose
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
-		
 
+	# Gravity
+	if is_on_floor():
+		touch_floor = true
+	if Input.is_action_just_pressed("Gravity"):
+		if can_gravity == true and touch_floor == true:
+			spider_cochon()
+			sprite.flip_v = (up_direction.y == 1)
+
+
+	# Ice
 	change_animation(direction)
 	move_and_slide()

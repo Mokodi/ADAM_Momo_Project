@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bply7v03aq6v2"
-path="res://.godot/imported/characterboddy-pixilart.png-b12f28cb80eef622e643f8451173199f.ctex"
+uid="uid://bs78ni5iyvkt"
+path="res://.godot/imported/Charge.png-eaa21170aac84a7f625515740d49f27e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Character/Josette/Asset body/characterboddy-pixilart.png"
-dest_files=["res://.godot/imported/characterboddy-pixilart.png-b12f28cb80eef622e643f8451173199f.ctex"]
+source_file="res://Character/Josette/Pouvoir/Fire/Charge.png"
+dest_files=["res://.godot/imported/Charge.png-eaa21170aac84a7f625515740d49f27e.ctex"]
 
 [params]
 
