@@ -1,17 +1,23 @@
-extends Area2D
+extends SetUpPowers
 
-# Called when the node enters the scene tree for the first time.
-func _ready() -> void:
-	pass # Replace with function body.
+func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée, le 
+					#joueur et la zone pour accorder le pouvoir du double saut
 
-# Called every frame. 'delta' is the elapsed time since the previous frame.
+	#print("quelqu'un est entré : ", body.name)
+	if body != josette:
+		return
+	josette.set_physics_process(false)  # bloque le script de Josette
+	josette.set_process(false)
+	body.can_double_jump = true
+	await death_anim()
+	josette.set_physics_process(true) # réactive le script de Josette
+	josette.set_process(true)
+	await show_power()
+	queue_free()
 
-func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée le joueur et la zone pour accorder le pouvoir du double saut
-	if body.name == "Josette":
-		print("Josette est dans la place")
-		if "can_double_jump" in body:
-			body.can_double_jump = true
-	
-			queue_free()
-		
-	
+	#le script utilisé à la base pour vérifier la faisabilité.
+	#if body.name == "Josette":
+	#	print("Josette est dans la place")
+	#	if "can_double_jump" in body:
+	#		body.can_double_jump = true
+	#		queue_free()
