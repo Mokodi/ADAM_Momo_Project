@@ -32,7 +32,7 @@ func death_anim() : #(1)
 #Il va fonctionner comme un interrupteur qui va "réveiller" le pouvoir dans le script du joueur
 
 func get_power() -> void: #(2)
-	pouvoir_activé.emit(true)
+	pouvoir_activé.emit() #mettre true dans emit ?
 	#print ("le joueur obtient le pouvoir")
 	#acquiert le pouvoir dans le tableau 
 	#name_power.append(pouvoir)

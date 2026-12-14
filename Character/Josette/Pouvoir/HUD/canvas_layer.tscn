@@ -42,6 +42,6 @@ layout_mode = 2
 texture = ExtResource("2_bvmsr")
 expand_mode = 3
 
-[node name="Double jump" type="TextureRect" parent="Control/HBoxContainer" unique_id=494196939]
+[node name="Doublejump" type="TextureRect" parent="Control/HBoxContainer" unique_id=494196939]
 layout_mode = 2
 texture = ExtResource("1_sx80v")

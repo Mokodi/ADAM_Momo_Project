@@ -51,6 +51,19 @@ var can_ice : bool = false
 func set_can_ice():
 	can_ice = true
 
+# Pour le HUD:
+func power_learnt(pouvoir: SetUpPowers.Power) -> bool:
+	match pouvoir:
+		SetUpPowers.Power.DOUBLE_JUMP:
+			return can_double_jump
+		SetUpPowers.Power.FIRE:
+			return can_fire
+		SetUpPowers.Power.GRAVITY:
+			return can_gravity
+		SetUpPowers.Power.COLDSNAP:
+			return can_ice
+	return false
+
 func _physics_process(delta: float) -> void:
 		
 	# Gravité:

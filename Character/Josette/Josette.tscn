@@ -352,7 +352,7 @@ animations = [{
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_g4v7s"]
 height = 62.0
 
-[node name="N_Josette" type="CharacterBody2D" unique_id=1029080438]
+[node name="N_Josette" type="CharacterBody2D" unique_id=1029080438 groups=["player"]]
 scale = Vector2(2, 2)
 script = ExtResource("1_kikfj")
 
