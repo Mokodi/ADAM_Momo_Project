@@ -41,7 +41,7 @@ func get_power() -> void: #(2)
 	#acquiert le pouvoir dans le tableau 
 	#name_power.append(pouvoir)
 	# await?
-func show_power(): #(3)
+func show_power(): #(3) --> Cette fonction n'est plus nécessaire, puisqu'on passe désormais par le hud.
 	pass
 	#print("pouvoir dans le hud")
 	# supprimer les fonctions? faire qu'elles ne se répète pas // queue free? quid?

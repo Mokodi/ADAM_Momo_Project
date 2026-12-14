@@ -12,7 +12,7 @@ func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée, le
 	else:
 		josette.set_physics_process(false)  # bloque le script de Josette
 		josette.set_process(false)
-		body.can_double_jump = true
+		pouvoir_activé.emit() 
 		await death_anim()
 		josette.set_physics_process(true) # réactive le script de Josette
 		josette.set_process(true)
