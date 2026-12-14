@@ -23,18 +23,18 @@ var counter_jump : int = 0
 var max_jump : int = 1
 var can_double_jump : bool = false
 func set_double_jump() -> void:
-	can_double_jump = true
+	can_double_jump = false
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 @onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
-var can_fire : bool = true
+var can_fire : bool = false
 func set_can_fire() -> void:
 	can_fire = true
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-var can_gravity : bool = true
+var can_gravity : bool = false
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():
@@ -44,7 +44,7 @@ func spider_cochon():
 	double_jump_velocity *=-1
 	touch_floor = false
 func set_can_gravity () -> void:
-	can_gravity = true
+	can_gravity = false
 
 # Ice Berk !
 var can_ice : bool = false
@@ -107,9 +107,6 @@ func _physics_process(delta: float) -> void:
 				flammèche.direction = -1
 			else:
 				flammèche.direction = 1
-			#		shooter_point.position.x *= 1
-			#		flamme.flip_h
-			#flammèche.direction = -1 if sprite.flip_h else 1 #--> Ca fonctionne mais merci chat gpt. On va essayez autre chose
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 
 	# Gravity

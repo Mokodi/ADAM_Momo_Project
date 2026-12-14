@@ -2,8 +2,10 @@ class_name SetUpPowers
 extends Area2D
 
 #Character
-@onready var josette: CharacterBody2D = %Josette
-@onready var death_animation: AnimatedSprite2D = josette.get_node("AnimatedSprite2D")
+@onready var josette: CharacterBody2D = get_tree().get_first_node_in_group("player")
+
+#Animation
+
 
 #Pouvoir
 signal pouvoir_activé(actif: bool)
@@ -17,12 +19,14 @@ const ICECOLD = preload("uid://b3dsedjslf4a0")
 const DBL_JUMP = preload("uid://b64m38f5x0dgk")
 var Icone : Array = [FLAMMEDOUDOUNE, GRAVITY, ICECOLD, DBL_JUMP]
 
+
 #chaque enfant va devoir exécuter 3 comportements, on va donc faire 3 fonctions pour:
 #(1) jouer l'animation de mort
 #(2) permettre l'acquisition du pouvoir 
 #(3) afficher le pouvoir à l'écran pour le reste du jeu
  
 func death_anim() : #(1)
+	var death_animation: AnimatedSprite2D = josette.get_node("AnimatedSprite2D")
 	death_animation.play("Dead")
 	await death_animation.animation_finished
 	#print("animation de mort")
@@ -43,7 +47,8 @@ func show_power(): #(3)
 	# supprimer les fonctions? faire qu'elles ne se répète pas // queue free? quid?
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	print("zone prête")
+	pass
+	#print("zone prête")
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
