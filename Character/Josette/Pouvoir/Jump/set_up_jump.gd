@@ -9,14 +9,15 @@ func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée, le
 	#print("quelqu'un est entré : ", body.name)
 	if body != josette:
 		return
-	josette.set_physics_process(false)  # bloque le script de Josette
-	josette.set_process(false)
-	body.can_double_jump = true
-	await death_anim()
-	josette.set_physics_process(true) # réactive le script de Josette
-	josette.set_process(true)
-	await show_power()
-	queue_free()
+	else:
+		josette.set_physics_process(false)  # bloque le script de Josette
+		josette.set_process(false)
+		body.can_double_jump = true
+		await death_anim()
+		josette.set_physics_process(true) # réactive le script de Josette
+		josette.set_process(true)
+		await show_power()
+		queue_free()
 
 	#le script utilisé à la base pour vérifier la faisabilité.
 	#if body.name == "Josette":

@@ -64,6 +64,9 @@ func power_learnt(pouvoir: SetUpPowers.Power) -> bool:
 			return can_ice
 	return false
 
+func _ready() -> void:
+	add_to_group("player")
+	
 func _physics_process(delta: float) -> void:
 		
 	# Gravité:
