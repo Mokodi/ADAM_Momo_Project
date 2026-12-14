@@ -17,6 +17,9 @@ func _ready() -> void:
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	for pouvoir in icones:
-		icones[pouvoir].visible = josette.power_learnt(pouvoir)
+		if josette.power_learnt(pouvoir) == true:
+			icones[pouvoir].visible = true
+		else:
+			icones[pouvoir].visible = false
 #Faire une boucle qui vérifie si le pouvoir est acquis, si c'est le cas
 #alors le hud affiche l'icone correspondant. Pour chaque icone, vérifier
