@@ -4600,7 +4600,7 @@ animation = &"banner"
 frame_progress = 0.89662635
 
 [node name="SetUp_Jump" parent="." unique_id=352091382 instance=ExtResource("10_jdv0y")]
-position = Vector2(-1622, 2596)
+position = Vector2(-1622, 2624)
 scale = Vector2(2, 1)
 
 [node name="Node2D" type="Node2D" parent="." unique_id=1609772600]
