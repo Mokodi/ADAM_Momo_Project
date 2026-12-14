@@ -17,8 +17,8 @@ func change_animation(direction:float):
 		sprite.play("Jump")
 
 # Pour le jump:
-var jump_velocity = -600.0
-var double_jump_velocity : float = -600
+@export var jump_velocity = -600.0
+@export var double_jump_velocity : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
 var can_double_jump : bool = false
