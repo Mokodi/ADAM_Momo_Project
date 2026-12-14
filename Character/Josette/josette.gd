@@ -23,7 +23,7 @@ var counter_jump : int = 0
 var max_jump : int = 1
 var can_double_jump : bool = false
 func set_double_jump() -> void:
-	can_double_jump = false
+	can_double_jump = true
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
