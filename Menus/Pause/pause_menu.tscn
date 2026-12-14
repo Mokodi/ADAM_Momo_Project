@@ -5,6 +5,7 @@
 [ext_resource type="AudioStream" uid="uid://ojg1wa8b46aw" path="res://Menus/Assets/Clicksound.ogg" id="3_1a6gg"]
 
 [node name="Pause Menu" type="CanvasLayer" unique_id=681596542]
+process_mode = 3
 script = ExtResource("1_nfgic")
 
 [node name="Panel" type="Panel" parent="." unique_id=2043311440]
