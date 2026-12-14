@@ -103,7 +103,10 @@ func _physics_process(delta: float) -> void:
 		if can_fire == true:
 			var flammèche = flamme_doudoune.instantiate() #on créé une instance de la scène flamme 
 			flammèche.global_position = shooter_point.global_position  #Pour que le projectile se crée au niveau du marqueur
-			#if direction < 0 : 
+			if sprite.flip_h:
+				flammèche.direction = -1
+			else:
+				flammèche.direction = 1
 			#		shooter_point.position.x *= 1
 			#		flamme.flip_h
 			#flammèche.direction = -1 if sprite.flip_h else 1 #--> Ca fonctionne mais merci chat gpt. On va essayez autre chose
