@@ -16,9 +16,6 @@ func change_animation(direction:float):
 	else:
 		sprite.play("Jump")
 
-
-
-
 # Pour le jump:
 @export var jump_velocity = -600.0
 @export var double_jump_velocity : float = -600
