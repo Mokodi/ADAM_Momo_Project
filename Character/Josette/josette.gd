@@ -1,6 +1,7 @@
 extends CharacterBody2D
 @onready var Josette: CharacterBody2D = $"."
 
+
 # Pour le déplacement:
 const SPEED = 300.0
 @export var acceleration: float = 0.3
@@ -8,7 +9,7 @@ const SPEED = 300.0
 
 # Pour les animations:
 func change_animation(direction:float):
-	if is_on_floor():
+	if is_on_floor() or is_on_wall():
 		if direction != 0:
 			sprite.play("Run")
 		else:
@@ -43,6 +44,7 @@ func spider_cochon():
 	jump_velocity *= -1
 	double_jump_velocity *=-1
 	touch_floor = false
+	velocity.y=200*gravity.y
 func set_can_gravity () -> void:
 	can_gravity = false
 
@@ -75,6 +77,8 @@ func _physics_process(delta: float) -> void:
 
 	# Jump
 	if is_on_floor(): #Ajout du counter_jump comme réinitialisation quand on touche le sol
+		counter_jump = 0
+	elif is_on_wall():
 		counter_jump = 0
 	else: # Ajout else pour éviter le problème d'indicage (si pas de else, un saut se fait gratuitement//le counter reste à 0 au premier saut)
 		if counter_jump == 0:
@@ -113,7 +117,7 @@ func _physics_process(delta: float) -> void:
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 
 	# Gravity
-	if is_on_floor():
+	if is_on_floor() or is_on_wall():
 		touch_floor = true
 	if Input.is_action_just_pressed("Gravity"):
 		if can_gravity == true and touch_floor == true:
