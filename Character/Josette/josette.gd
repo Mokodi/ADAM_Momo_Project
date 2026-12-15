@@ -16,6 +16,9 @@ func change_animation(direction:float):
 	else:
 		sprite.play("Jump")
 
+
+
+
 # Pour le jump:
 @export var jump_velocity = -600.0
 @export var double_jump_velocity : float = -600
@@ -122,5 +125,14 @@ func _physics_process(delta: float) -> void:
 
 
 	# Ice
+	
 	change_animation(direction)
 	move_and_slide()
+	
+	#Déplacement d'objets
+
+	for i in get_slide_collision_count():
+		var collision = get_slide_collision(i)
+		if collision.get_collider() is RigidBody2D:
+			collision.get_collider().apply_central_impulse(Vector2(100,0)*direction)
+			#Attention: encore buggé. à investiguer.

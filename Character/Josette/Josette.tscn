@@ -354,6 +354,7 @@ height = 62.0
 
 [node name="N_Josette" type="CharacterBody2D" unique_id=1029080438 groups=["player"]]
 scale = Vector2(2, 2)
+collision_priority = 2.0
 script = ExtResource("1_kikfj")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=758954399]
