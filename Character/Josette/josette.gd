@@ -35,7 +35,7 @@ func set_can_fire() -> void:
 	can_fire = true
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-var can_gravity : bool = false
+var can_gravity : bool = true
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():

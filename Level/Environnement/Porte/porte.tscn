@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://cqfocuuw02xp8"]
+
+[ext_resource type="Script" uid="uid://btfmwrskqrd37" path="res://Level/Environnement/Porte/porte.gd" id="1_a12r4"]
+[ext_resource type="Texture2D" uid="uid://b4de02tcoo727" path="res://Level/Environnement/Porte/Castle_Dungeon_decor_2.png" id="1_kvxnp"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ubm8q"]
+
+[node name="Porte" type="AnimatableBody2D" unique_id=1016806722]
+script = ExtResource("1_a12r4")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1470115239]
+position = Vector2(1, 6)
+shape = SubResource("RectangleShape2D_ubm8q")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=779809733]
+position = Vector2(0.9999995, 5.5)
+scale = Vector2(0.65625, 0.65625)
+texture = ExtResource("1_kvxnp")
+hframes = 3
+vframes = 3
+frame = 6
