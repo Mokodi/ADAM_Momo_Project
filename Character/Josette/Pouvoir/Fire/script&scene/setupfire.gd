@@ -1,0 +1,21 @@
+extends SetUpPowers
+
+func _ready() -> void:
+	super()
+	pouvoir_activé.connect(josette.set_can_fire)
+
+func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
+					# joueur et la zone pour accorder le pouvoir du double saut
+
+	#print("quelqu'un est entré : ", body.name)
+	if body != josette:
+		return
+	else:
+		josette.set_physics_process(false)  # bloque le script de Josette
+		josette.set_process(false)
+		pouvoir_activé.emit() 
+		await death_anim()
+		josette.set_physics_process(true) # réactive le script de Josette
+		josette.set_process(true)
+		await show_power()
+		queue_free()

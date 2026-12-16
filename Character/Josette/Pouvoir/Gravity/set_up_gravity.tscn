@@ -10,5 +10,3 @@ script = ExtResource("1_qvfyw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1593990949]
 shape = SubResource("RectangleShape2D_xujqy")
-
-[connection signal="pouvoir_activé" from="." to="." method="_on_pouvoir_activé"]

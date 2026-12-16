@@ -2,21 +2,22 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://bs78ni5iyvkt"
-path="res://.godot/imported/Charge.png-eaa21170aac84a7f625515740d49f27e.ctex"
+uid="uid://dutf5l2ja4aau"
+path="res://.godot/imported/Group 6 - 4.png-07d0586e1d2f4552d4d3beab7e459d95.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Character/Josette/Pouvoir/Fire/Charge.png"
-dest_files=["res://.godot/imported/Charge.png-eaa21170aac84a7f625515740d49f27e.ctex"]
+source_file="res://Character/Josette/Pouvoir/Fire/asset/Group 6 - 4.png"
+dest_files=["res://.godot/imported/Group 6 - 4.png-07d0586e1d2f4552d4d3beab7e459d95.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

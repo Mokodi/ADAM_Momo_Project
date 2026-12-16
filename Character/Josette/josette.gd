@@ -27,7 +27,7 @@ func set_double_jump() -> void:
 	can_double_jump = true
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
-@onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/flamme_doudoune.tscn")
+@onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/script&scene/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 @onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
 var can_fire : bool = false

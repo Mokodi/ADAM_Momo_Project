@@ -8,6 +8,7 @@
 [ext_resource type="PackedScene" uid="uid://bp8rfw07yifhh" path="res://Parallax/parallax.tscn" id="10_s3d3a"]
 [ext_resource type="PackedScene" uid="uid://c6ktby23d08bq" path="res://Character/Josette/Pouvoir/Gravity/set_up_gravity.tscn" id="11_l1fke"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
+[ext_resource type="PackedScene" uid="uid://s1mx475qi5av" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.tscn" id="12_l1fke"]
 [ext_resource type="PackedScene" uid="uid://dxqtp6pii5uv2" path="res://Character/Josette/Pouvoir/HUD/canvas_layer.tscn" id="13_cggew"]
 [ext_resource type="PackedScene" uid="uid://bk1nuxvq3p7vt" path="res://Level/Environnement/caillou_plateforme/caillou.tscn" id="13_ei6oq"]
 [ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="14_ei6oq"]
@@ -89,7 +90,7 @@ animations = [{
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(-256, -111)
+position = Vector2(11337, 1279)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -294,5 +295,6 @@ scale = Vector2(2, 1)
 position = Vector2(4688, 2602)
 scale = Vector2(3.5, 1)
 
-[connection signal="body_entered" from="PowerZone/SetUp_Jump" to="PowerZone/SetUp_Jump" method="_on_body_entered"]
-[connection signal="body_entered" from="PowerZone/Set_up_gravity" to="Josette" method="_on_set_up_gravity_body_entered"]
+[node name="setup_fire" parent="PowerZone" unique_id=409573024 instance=ExtResource("12_l1fke")]
+position = Vector2(11371, 1388.0001)
+scale = Vector2(3.5, 3.5)

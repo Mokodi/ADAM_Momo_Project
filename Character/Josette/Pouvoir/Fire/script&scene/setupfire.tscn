@@ -1,0 +1,13 @@
+[gd_scene format=3 uid="uid://s1mx475qi5av"]
+
+[ext_resource type="Script" uid="uid://bfq6vwku8lstr" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.gd" id="1_bn1ei"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_pa8sr"]
+size = Vector2(22, 27)
+
+[node name="setup_fire" type="Area2D" unique_id=409573024]
+script = ExtResource("1_bn1ei")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=467255778]
+position = Vector2(33, -3.5)
+shape = SubResource("RectangleShape2D_pa8sr")

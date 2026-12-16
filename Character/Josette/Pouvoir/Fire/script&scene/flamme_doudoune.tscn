@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://c4tv0s0gvqmj"]
 
-[ext_resource type="Script" uid="uid://cmaiuoj1nt5s5" path="res://Character/Josette/Pouvoir/Fire/flamme_doudoune.gd" id="1_e7vq8"]
-[ext_resource type="Texture2D" uid="uid://bs78ni5iyvkt" path="res://Character/Josette/Pouvoir/Fire/Charge.png" id="2_e7vq8"]
+[ext_resource type="Script" uid="uid://cmaiuoj1nt5s5" path="res://Character/Josette/Pouvoir/Fire/script&scene/flamme_doudoune.gd" id="1_e7vq8"]
+[ext_resource type="Texture2D" uid="uid://bs78ni5iyvkt" path="res://Character/Josette/Pouvoir/Fire/asset/Charge.png" id="2_e7vq8"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6ofjj"]
 atlas = ExtResource("2_e7vq8")
