@@ -4,11 +4,10 @@ extends Area2D
 #Character
 @onready var josette: CharacterBody2D = get_tree().get_first_node_in_group("player")
 
-#Animation
-
+#Signal
+signal pouvoir_activé()
 
 #Pouvoir
-signal pouvoir_activé(actif: bool)
 enum Power {DOUBLE_JUMP, FIRE, GRAVITY, COLDSNAP}
 var power: Power
 
@@ -24,7 +23,8 @@ var Icone : Array = [FLAMMEDOUDOUNE, GRAVITY, ICECOLD, DBL_JUMP]
 #(1) jouer l'animation de mort
 #(2) permettre l'acquisition du pouvoir 
 #(3) afficher le pouvoir à l'écran pour le reste du jeu
- 
+func _on_body_entered(_body: Node2D) -> void:
+	pass
 func death_anim() : #(1)
 	var death_animation: AnimatedSprite2D = josette.get_node("AnimatedSprite2D")
 	death_animation.play("Dead")
@@ -47,7 +47,8 @@ func show_power(): #(3) --> Cette fonction n'est plus nécessaire, puisqu'on pas
 	# supprimer les fonctions? faire qu'elles ne se répète pas // queue free? quid?
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	pass
+	if not body_entered.is_connected(_on_body_entered):
+		body_entered.connect(_on_body_entered)
 	#print("zone prête")
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.

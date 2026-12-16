@@ -29,13 +29,13 @@ offset_bottom = 264.0
 grow_horizontal = 0
 scale = Vector2(0.25, 0.25)
 
-[node name="Fire" type="TextureRect" parent="Control/HBoxContainer" unique_id=186840421]
-layout_mode = 2
-texture = ExtResource("3_6iwvk")
-
 [node name="Ice" type="TextureRect" parent="Control/HBoxContainer" unique_id=432952415]
 layout_mode = 2
 texture = ExtResource("4_vsn0n")
+
+[node name="Fire" type="TextureRect" parent="Control/HBoxContainer" unique_id=186840421]
+layout_mode = 2
+texture = ExtResource("3_6iwvk")
 
 [node name="Gravity" type="TextureRect" parent="Control/HBoxContainer" unique_id=1319644029]
 layout_mode = 2

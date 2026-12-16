@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c6ktby23d08bq"]
+
+[ext_resource type="Script" uid="uid://cbj55r2l00sak" path="res://Character/Josette/Pouvoir/Gravity/set_up_gravity.gd" id="1_qvfyw"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_xujqy"]
+size = Vector2(473, 49)
+
+[node name="Set_up_gravity" type="Area2D" unique_id=1389348774]
+script = ExtResource("1_qvfyw")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1593990949]
+shape = SubResource("RectangleShape2D_xujqy")
+
+[connection signal="pouvoir_activé" from="." to="." method="_on_pouvoir_activé"]

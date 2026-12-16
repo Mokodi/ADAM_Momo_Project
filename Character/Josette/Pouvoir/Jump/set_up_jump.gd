@@ -1,9 +1,10 @@
 extends SetUpPowers
 
 func _ready() -> void:
+	super()
 	pouvoir_activé.connect(josette.set_double_jump)
 
-func _on_body_entered(body: Node2D) -> void: #Signal qui connecte l'entrée, le 
+func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
 					# joueur et la zone pour accorder le pouvoir du double saut
 
 	#print("quelqu'un est entré : ", body.name)
