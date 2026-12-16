@@ -1,0 +1,55 @@
+[gd_scene format=3 uid="uid://c0887kaqe5kmx"]
+
+[ext_resource type="Script" uid="uid://cbl6juhduvv1f" path="res://Level/Environnement/portail/portail.gd" id="1_2to0o"]
+[ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="1_lb3d6"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lb3d6"]
+atlas = ExtResource("1_lb3d6")
+region = Rect2(18, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2to0o"]
+atlas = ExtResource("1_lb3d6")
+region = Rect2(81, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_n3il5"]
+atlas = ExtResource("1_lb3d6")
+region = Rect2(144, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fnufp"]
+atlas = ExtResource("1_lb3d6")
+region = Rect2(207, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_0eimv"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lb3d6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2to0o")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_n3il5")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fnufp")
+}],
+"loop": 1,
+"name": &"P-body",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ei6oq"]
+radius = 12.5
+height = 52.0
+
+[node name="Portal" type="Area2D" unique_id=1467359441 groups=["portail"]]
+script = ExtResource("1_2to0o")
+
+[node name="Animation" type="AnimatedSprite2D" parent="." unique_id=1949909676]
+sprite_frames = SubResource("SpriteFrames_0eimv")
+animation = &"P-body"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1534591658]
+position = Vector2(-0.5, -1)
+shape = SubResource("CapsuleShape2D_ei6oq")
