@@ -1,0 +1,102 @@
+[gd_scene format=3 uid="uid://saxfvwbahqki"]
+
+[ext_resource type="Script" uid="uid://35j27yok68gu" path="res://Level/Environnement/firecamp/firecamp.gd" id="1_iktyx"]
+[ext_resource type="Texture2D" uid="uid://clr6jedlvbxoq" path="res://Level/Asset/firecamp/Group 4 - 2.png" id="2_djpd0"]
+[ext_resource type="Texture2D" uid="uid://gb12a3ktnea2" path="res://Level/Asset/Swamp Asset/3 Objects/Stones/4.png" id="3_pvsuq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pj83k"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_rjkxq"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nd6bb"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2wx7w"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bh14i"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_66eqw"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_yt0pl"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_00mxd"]
+atlas = ExtResource("2_djpd0")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_47ugc"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pj83k")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_rjkxq")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nd6bb")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2wx7w")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bh14i")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_66eqw")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_yt0pl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_00mxd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_yly0d"]
+radius = 14.0
+height = 44.0
+
+[node name="Firecamp" type="Node2D" unique_id=1961903357]
+script = ExtResource("1_iktyx")
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1806909893]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="StaticBody2D" unique_id=2024653374]
+self_modulate = Color(1, 1, 0.21176471, 1)
+sprite_frames = SubResource("SpriteFrames_47ugc")
+frame_progress = 0.84006727
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="StaticBody2D" unique_id=1084641214]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1456550066]
+visible = false
+shape = SubResource("CapsuleShape2D_yly0d")
+
+[node name="4" type="Sprite2D" parent="StaticBody2D" unique_id=64820027]
+modulate = Color(0.25912365, 0.10891102, 0, 1)
+position = Vector2(-11, 18.999998)
+scale = Vector2(0.55263156, 0.3)
+texture = ExtResource("3_pvsuq")
+
+[node name="5" type="Sprite2D" parent="StaticBody2D" unique_id=1173987440]
+modulate = Color(0.25882354, 0.10980392, 0, 1)
+position = Vector2(4, 19)
+scale = Vector2(0.5482456, 0.3)
+texture = ExtResource("3_pvsuq")
+flip_h = true
