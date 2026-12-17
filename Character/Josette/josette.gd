@@ -3,7 +3,7 @@ extends CharacterBody2D
 
 
 # Pour le déplacement:
-const SPEED = 300.0
+const SPEED: float = 300
 @export var acceleration: float = 0.3
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
@@ -22,7 +22,7 @@ func change_animation(direction:float):
 @export var double_jump_velocity : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
-var can_double_jump : bool = false
+var can_double_jump : bool = true
 func set_double_jump() -> void:
 	can_double_jump = true
 
@@ -70,7 +70,6 @@ func _ready() -> void:
 	add_to_group("player")
 	
 func _physics_process(delta: float) -> void:
-		
 	# Gravité:
 	if not is_on_floor():
 		velocity += get_gravity() * gravity * delta 

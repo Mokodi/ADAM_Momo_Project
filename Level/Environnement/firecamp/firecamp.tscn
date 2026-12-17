@@ -87,6 +87,7 @@ frame_progress = 0.84006727
 
 [node name="feu" type="AudioStreamPlayer2D" parent="StaticBody2D/AnimatedSprite2D" unique_id=1084641214]
 stream = ExtResource("3_djpd0")
+max_distance = 1300.0
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1456550066]
 visible = false
