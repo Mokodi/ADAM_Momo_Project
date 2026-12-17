@@ -18,3 +18,4 @@ stream = ExtResource("2_u3rjt")
 autoplay = true
 
 [node name="Timer" type="Timer" parent="." unique_id=794243778]
+wait_time = 3.0

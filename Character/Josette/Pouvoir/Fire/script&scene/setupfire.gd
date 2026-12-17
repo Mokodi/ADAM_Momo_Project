@@ -1,6 +1,7 @@
 extends SetUpPowers
 var josette_inzone: bool = false #est-ce que josette est dans la zone?
 @onready var touss: AudioStreamPlayer2D = $CollisionShape2D/touss
+@onready var timer: Timer = $Timer
 
 
 func _ready() -> void:
@@ -10,18 +11,21 @@ func _ready() -> void:
 func _on_body_exited(body:Node2D) -> void:
 	if body == josette :
 		josette_inzone = false
+		timer.stop()
 
 func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
 					# joueur et la zone pour accorder le pouvoir du double saut
 	if body != josette:
 			return
 	else: 
+		timer.start()
 		touss.play()
 		josette_inzone = true
-		await get_tree().create_timer(3.0).timeout #permet de créer le timer
+		
 		
 		if not josette_inzone == true:
 			touss.stop()
+			timer.stop()
 			return
 		
 		else:
