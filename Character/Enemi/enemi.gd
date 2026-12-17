@@ -1,5 +1,6 @@
 extends CharacterBody2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
+@onready var ray_cast_gauche: RayCast2D = $RayCastGauche
 
 @export var speed: float = 100
 var direction : float = 1
