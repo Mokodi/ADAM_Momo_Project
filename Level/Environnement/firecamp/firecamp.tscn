@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://35j27yok68gu" path="res://Level/Environnement/firecamp/firecamp.gd" id="1_iktyx"]
 [ext_resource type="Texture2D" uid="uid://clr6jedlvbxoq" path="res://Level/Asset/firecamp/Group 4 - 2.png" id="2_djpd0"]
+[ext_resource type="AudioStream" uid="uid://deo4abwxcybnk" path="res://Level/Environnement/firecamp/soundreality-fire-crackling-528620.mp3" id="3_djpd0"]
 [ext_resource type="Texture2D" uid="uid://gb12a3ktnea2" path="res://Level/Asset/Swamp Asset/3 Objects/Stones/4.png" id="3_pvsuq"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_pj83k"]
@@ -76,13 +77,16 @@ height = 44.0
 script = ExtResource("1_iktyx")
 
 [node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1806909893]
+collision_layer = 2
+collision_mask = 2
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="StaticBody2D" unique_id=2024653374]
 self_modulate = Color(1, 1, 0.21176471, 1)
 sprite_frames = SubResource("SpriteFrames_47ugc")
 frame_progress = 0.84006727
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="StaticBody2D" unique_id=1084641214]
+[node name="feu" type="AudioStreamPlayer2D" parent="StaticBody2D/AnimatedSprite2D" unique_id=1084641214]
+stream = ExtResource("3_djpd0")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1456550066]
 visible = false

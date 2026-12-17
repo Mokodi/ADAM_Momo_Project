@@ -15,6 +15,7 @@
 [ext_resource type="PackedScene" uid="uid://dxqtp6pii5uv2" path="res://Character/Josette/Pouvoir/HUD/canvas_layer.tscn" id="13_cggew"]
 [ext_resource type="PackedScene" uid="uid://bk1nuxvq3p7vt" path="res://Level/Environnement/caillou_plateforme/caillou_Odor.tscn" id="13_ei6oq"]
 [ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="14_ei6oq"]
+[ext_resource type="PackedScene" uid="uid://6js80vkforqj" path="res://Character/Enemi/Enemi.tscn" id="16_6yxv4"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ei6oq"]
 size = Vector2(319, 76)
@@ -96,7 +97,7 @@ animations = [{
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(11299, 1278)
+position = Vector2(1868, 2425)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -106,6 +107,10 @@ acceleration = 0.5
 [node name="HUD" parent="." unique_id=5649159 instance=ExtResource("13_cggew")]
 
 [node name="Objects" type="Node" parent="." unique_id=1748850533]
+
+[node name="Firecamp" parent="Objects" unique_id=1961903357 instance=ExtResource("9_jdv0y")]
+position = Vector2(11490, 1371)
+scale = Vector2(2, 2)
 
 [node name="Porte" parent="Objects" unique_id=398741832 instance=ExtResource("5_ei6oq")]
 position = Vector2(2982, 797.9999)
@@ -305,10 +310,6 @@ z_index = -10
 position = Vector2(2, -9)
 metadata/_edit_lock_ = true
 
-[node name="Node2D" parent="Tiles" unique_id=1961903357 instance=ExtResource("9_jdv0y")]
-position = Vector2(11488, 1380)
-scale = Vector2(2, 2)
-
 [node name="PowerZone" type="Node" parent="." unique_id=557229695]
 
 [node name="SetUp_Jump" parent="PowerZone" unique_id=352091382 instance=ExtResource("10_jdv0y")]
@@ -322,3 +323,9 @@ scale = Vector2(3.5, 1)
 [node name="setup_fire" parent="PowerZone" unique_id=409573024 instance=ExtResource("12_l1fke")]
 position = Vector2(11371, 1388.0001)
 scale = Vector2(3.5, 3.5)
+
+[node name="Garde" parent="." unique_id=760195898 instance=ExtResource("16_6yxv4")]
+position = Vector2(2497, 2528)
+scale = Vector2(2, 2)
+
+[connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]

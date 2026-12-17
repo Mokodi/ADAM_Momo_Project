@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://s1mx475qi5av"]
 
 [ext_resource type="Script" uid="uid://bfq6vwku8lstr" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.gd" id="1_bn1ei"]
+[ext_resource type="AudioStream" uid="uid://sy3rltaqprf" path="res://Level/Environnement/firecamp/cough_short.wav" id="2_u3rjt"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pa8sr"]
 size = Vector2(22, 27)
@@ -11,3 +12,9 @@ script = ExtResource("1_bn1ei")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=467255778]
 position = Vector2(33, -3.5)
 shape = SubResource("RectangleShape2D_pa8sr")
+
+[node name="touss" type="AudioStreamPlayer2D" parent="CollisionShape2D" unique_id=463850328]
+stream = ExtResource("2_u3rjt")
+autoplay = true
+
+[node name="Timer" type="Timer" parent="." unique_id=794243778]
