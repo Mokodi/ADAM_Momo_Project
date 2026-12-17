@@ -1,17 +1,15 @@
 [gd_scene format=3 uid="uid://bk1nuxvq3p7vt"]
 
-[ext_resource type="Script" uid="uid://4r5mej2k5s07" path="res://Level/Environnement/caillou_plateforme/caillou.gd" id="1_v7h3m"]
+[ext_resource type="Script" uid="uid://4r5mej2k5s07" path="res://Level/Environnement/caillou_plateforme/caillou_Odor.gd" id="1_v7h3m"]
 [ext_resource type="Texture2D" uid="uid://clxpmalpgfyi" path="res://Level/Asset/Swamp Asset/3 Objects/Stones/5.png" id="2_kjk1q"]
 
 [node name="Caillou" type="RigidBody2D" unique_id=74472006]
 script = ExtResource("1_v7h3m")
 
 [node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="." unique_id=1397577203]
-position = Vector2(543, 392.00003)
 scale = Vector2(2.3387096, 2.403226)
-polygon = PackedVector2Array(-19.241379, 15.812073, 11.117233, 16.22818, 10.6896515, -14.147659, 2.1379242, -14.5637665, -17.958618, -13.315445)
+polygon = PackedVector2Array(-19.241379, 15.812073, 15.820689, 15.812079, 14.110345, -14.14765, 2.1379242, -14.5637665, -17.958618, -13.315445)
 
 [node name="Pierre" type="Sprite2D" parent="." unique_id=1251801448]
-position = Vector2(533.75, 395.25)
 scale = Vector2(2.3387096, 2.403226)
 texture = ExtResource("2_kjk1q")
