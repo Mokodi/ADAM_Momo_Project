@@ -97,7 +97,9 @@ animations = [{
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(9216, -297)
+position = Vector2(658, -77)
+collision_layer = 15
+collision_mask = 15
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -324,8 +326,42 @@ scale = Vector2(3.5, 1)
 position = Vector2(11371, 1388.0001)
 scale = Vector2(3.5, 3.5)
 
-[node name="Garde" parent="." unique_id=760195898 instance=ExtResource("16_6yxv4")]
-position = Vector2(2497, 2528)
+[node name="Enemis" type="Node" parent="." unique_id=836323610]
+
+[node name="Garde" parent="Enemis" unique_id=760195898 instance=ExtResource("16_6yxv4")]
+position = Vector2(1227, 2542)
 scale = Vector2(2, 2)
 
+[node name="Garde trou" parent="Enemis" unique_id=1977936458 instance=ExtResource("16_6yxv4")]
+position = Vector2(1353, 279)
+scale = Vector2(2, 2)
+
+[node name="MarkerRight" parent="Enemis/Garde trou" index="0" unique_id=232539206]
+position = Vector2(17, -1.5)
+
+[node name="MarkerLeft" parent="Enemis/Garde trou" index="1" unique_id=808662398]
+position = Vector2(-58, -1)
+
+[node name="Garde Rapide" parent="Enemis" unique_id=186813101 instance=ExtResource("16_6yxv4")]
+position = Vector2(2116, 2546)
+scale = Vector2(2, 2)
+
+[node name="CharacterBody2D" parent="Enemis/Garde Rapide" index="2" unique_id=260967751]
+speed = 300.0
+
+[node name="Garde chemin court" parent="Enemis" unique_id=582581082 instance=ExtResource("16_6yxv4")]
+position = Vector2(3108, 2544)
+scale = Vector2(2, 2)
+
+[node name="MarkerRight" parent="Enemis/Garde chemin court" index="0" unique_id=232539206]
+position = Vector2(115.5, 0)
+
+[node name="MarkerLeft" parent="Enemis/Garde chemin court" index="1" unique_id=808662398]
+position = Vector2(-76.5, 0.5)
+
 [connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]
+
+[editable path="Enemis/Garde"]
+[editable path="Enemis/Garde trou"]
+[editable path="Enemis/Garde Rapide"]
+[editable path="Enemis/Garde chemin court"]

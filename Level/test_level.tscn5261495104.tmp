@@ -1,0 +1,331 @@
+[gd_scene format=3 uid="uid://qy6bvm0g2467"]
+
+[ext_resource type="PackedScene" uid="uid://c0887kaqe5kmx" path="res://Level/Environnement/portail/portail.tscn" id="1_lofo3"]
+[ext_resource type="Script" uid="uid://cenej4uvkxdha" path="res://Level/interrupteurporte.gd" id="3_cggew"]
+[ext_resource type="PackedScene" uid="uid://cqfocuuw02xp8" path="res://Level/Environnement/Porte/porte.tscn" id="5_ei6oq"]
+[ext_resource type="AudioStream" uid="uid://cp5ndwvpsykv1" path="res://Level/Environnement/Porte/stone_push_medium.wav" id="5_lofo3"]
+[ext_resource type="Texture2D" uid="uid://bruf6emq01n63" path="res://Level/Asset/Swamp Asset/4 Animated objects/Flag.png" id="8_g1ltl"]
+[ext_resource type="PackedScene" uid="uid://cuvoxsmwwqihd" path="res://Level/tiles.tscn" id="8_yly0d"]
+[ext_resource type="PackedScene" uid="uid://saxfvwbahqki" path="res://Level/Environnement/firecamp/firecamp.tscn" id="9_jdv0y"]
+[ext_resource type="PackedScene" uid="uid://ukqo836dagpk" path="res://Character/Josette/Pouvoir/Jump/set_up_jump.tscn" id="10_jdv0y"]
+[ext_resource type="PackedScene" uid="uid://bp8rfw07yifhh" path="res://Parallax/parallax.tscn" id="10_s3d3a"]
+[ext_resource type="PackedScene" uid="uid://c6ktby23d08bq" path="res://Character/Josette/Pouvoir/Gravity/set_up_gravity.tscn" id="11_l1fke"]
+[ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
+[ext_resource type="PackedScene" uid="uid://s1mx475qi5av" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.tscn" id="12_l1fke"]
+[ext_resource type="PackedScene" uid="uid://dxqtp6pii5uv2" path="res://Character/Josette/Pouvoir/HUD/canvas_layer.tscn" id="13_cggew"]
+[ext_resource type="PackedScene" uid="uid://bk1nuxvq3p7vt" path="res://Level/Environnement/caillou_plateforme/caillou_Odor.tscn" id="13_ei6oq"]
+[ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="14_ei6oq"]
+[ext_resource type="PackedScene" uid="uid://6js80vkforqj" path="res://Character/Enemi/Enemi.tscn" id="16_6yxv4"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_ei6oq"]
+size = Vector2(319, 76)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6emce"]
+atlas = ExtResource("8_g1ltl")
+region = Rect2(0, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lowby"]
+atlas = ExtResource("8_g1ltl")
+region = Rect2(48, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58smv"]
+atlas = ExtResource("8_g1ltl")
+region = Rect2(96, 0, 48, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_a25ih"]
+atlas = ExtResource("8_g1ltl")
+region = Rect2(144, 0, 48, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_yf5fn"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6emce")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lowby")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58smv")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_a25ih")
+}],
+"loop": 1,
+"name": &"banner",
+"speed": 5.0
+}]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_lofo3"]
+atlas = ExtResource("14_ei6oq")
+region = Rect2(18, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6yxv4"]
+atlas = ExtResource("14_ei6oq")
+region = Rect2(81, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_g1ltl"]
+atlas = ExtResource("14_ei6oq")
+region = Rect2(144, 0, 32, 64)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_adekh"]
+atlas = ExtResource("14_ei6oq")
+region = Rect2(207, 0, 32, 64)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_x4u2r"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_lofo3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6yxv4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_g1ltl")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_adekh")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Test" type="Node2D" unique_id=1257542628]
+
+[node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
+unique_name_in_owner = true
+z_index = 1
+position = Vector2(1648, 2163)
+collision_priority = 4.0
+floor_stop_on_slope = false
+floor_max_angle = 0.19896753
+floor_snap_length = 32.0
+acceleration = 0.5
+
+[node name="HUD" parent="." unique_id=5649159 instance=ExtResource("13_cggew")]
+
+[node name="Objects" type="Node" parent="." unique_id=1748850533]
+
+[node name="Firecamp" parent="Objects" unique_id=1961903357 instance=ExtResource("9_jdv0y")]
+position = Vector2(11490, 1371)
+scale = Vector2(2, 2)
+
+[node name="Porte" parent="Objects" unique_id=398741832 instance=ExtResource("5_ei6oq")]
+position = Vector2(2982, 797.9999)
+scale = Vector2(4.2, 7.3)
+collision_mask = 4294967295
+h_ouverture = 150.0
+
+[node name="interrupteurporte" type="Area2D" parent="Objects" unique_id=1079268026]
+position = Vector2(544, 2570)
+script = ExtResource("3_cggew")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Objects/interrupteurporte" unique_id=1595056049]
+position = Vector2(168.5, 50)
+shape = SubResource("RectangleShape2D_ei6oq")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Objects/interrupteurporte" unique_id=692417751]
+stream = ExtResource("5_lofo3")
+
+[node name="Caillou" parent="Objects" unique_id=74472006 instance=ExtResource("13_ei6oq")]
+position = Vector2(165, 1099)
+collision_priority = 2.0
+mass = 3.5
+lock_rotation = true
+
+[node name="Flag" type="AnimatedSprite2D" parent="Objects" unique_id=844574564]
+modulate = Color(0.97415644, 0.50927585, 0.37357494, 1)
+position = Vector2(2919, 11)
+scale = Vector2(3, 3)
+sprite_frames = SubResource("SpriteFrames_yf5fn")
+animation = &"banner"
+frame_progress = 0.89662635
+
+[node name="Portail de départ" type="AnimatedSprite2D" parent="Objects" unique_id=218100789]
+unique_name_in_owner = true
+self_modulate = Color(0.80784315, 0.3254902, 0.011764706, 1)
+position = Vector2(7396.5, 1880)
+scale = Vector2(4.593758, 2.375)
+sprite_frames = SubResource("SpriteFrames_x4u2r")
+frame_progress = 0.22518255
+
+[node name="Les portails" type="Node" parent="Objects" unique_id=2120307459]
+
+[node name="Portal" parent="Objects/Les portails" unique_id=1662690567 instance=ExtResource("1_lofo3")]
+position = Vector2(7630.9995, 1908.9999)
+rotation = 1.5707964
+scale = Vector2(3.37, 3.37)
+
+[node name="Portal2" parent="Objects/Les portails" unique_id=827787230 instance=ExtResource("1_lofo3")]
+position = Vector2(7384, 1282.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal3" parent="Objects/Les portails" unique_id=1404042857 instance=ExtResource("1_lofo3")]
+position = Vector2(8464, 1747.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal4" parent="Objects/Les portails" unique_id=1467359441 instance=ExtResource("1_lofo3")]
+position = Vector2(9576, 2507.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal5" parent="Objects/Les portails" unique_id=731004377 instance=ExtResource("1_lofo3")]
+position = Vector2(7870, 1155.9998)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal6" parent="Objects/Les portails" unique_id=1929732122 instance=ExtResource("1_lofo3")]
+position = Vector2(7324, 16.000244)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal7" parent="Objects/Les portails" unique_id=742291878 instance=ExtResource("1_lofo3")]
+position = Vector2(8060.001, 348)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal8" parent="Objects/Les portails" unique_id=1473691897 instance=ExtResource("1_lofo3")]
+position = Vector2(8347.001, 1015.00024)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal9" parent="Objects/Les portails" unique_id=1147164563 instance=ExtResource("1_lofo3")]
+position = Vector2(8922.001, 1412.0002)
+rotation = -0.7853982
+scale = Vector2(8, 4)
+
+[node name="Portal10" parent="Objects/Les portails" unique_id=480392377 instance=ExtResource("1_lofo3")]
+position = Vector2(10143, 1111.9998)
+rotation = -0.7853982
+scale = Vector2(8, 4)
+
+[node name="Portal12" parent="Objects/Les portails" unique_id=623415568 instance=ExtResource("1_lofo3")]
+position = Vector2(7639.0005, 558.00024)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal13" parent="Objects/Les portails" unique_id=1745777094 instance=ExtResource("1_lofo3")]
+position = Vector2(7321, 249)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal14" parent="Objects/Les portails" unique_id=2139047537 instance=ExtResource("1_lofo3")]
+position = Vector2(9614, 1310.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal26" parent="Objects/Les portails" unique_id=466904413 instance=ExtResource("1_lofo3")]
+position = Vector2(8736, 802.00024)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal27" parent="Objects/Les portails" unique_id=780496439 instance=ExtResource("1_lofo3")]
+position = Vector2(8474, 174.99951)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal28" parent="Objects/Les portails" unique_id=1395483514 instance=ExtResource("1_lofo3")]
+position = Vector2(9861, 1918.9995)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal15" parent="Objects/Les portails" unique_id=1151428015 instance=ExtResource("1_lofo3")]
+position = Vector2(9111, 2412.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal18" parent="Objects/Les portails" unique_id=1882884487 instance=ExtResource("1_lofo3")]
+position = Vector2(9357, 2041.0005)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal25" parent="Objects/Les portails" unique_id=1394968815 instance=ExtResource("1_lofo3")]
+position = Vector2(9652.001, 1131)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal29" parent="Objects/Les portails" unique_id=951489638 instance=ExtResource("1_lofo3")]
+position = Vector2(10890.001, 1960)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal30" parent="Objects/Les portails" unique_id=992796275 instance=ExtResource("1_lofo3")]
+position = Vector2(9184.001, 244.00049)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal31" parent="Objects/Les portails" unique_id=1892360091 instance=ExtResource("1_lofo3")]
+position = Vector2(8861.001, -41)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal16" parent="Objects/Les portails" unique_id=174943815 instance=ExtResource("1_lofo3")]
+position = Vector2(8426, 2337.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal17" parent="Objects/Les portails" unique_id=525789860 instance=ExtResource("1_lofo3")]
+position = Vector2(8057.0005, 1603.0002)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Portal19" parent="Objects/Les portails" unique_id=889923967 instance=ExtResource("1_lofo3")]
+position = Vector2(9179, 2914)
+rotation = -1.5707964
+scale = Vector2(6, 6)
+
+[node name="Portal22" parent="Objects/Les portails" unique_id=395133008 instance=ExtResource("1_lofo3")]
+position = Vector2(11640, 2297)
+rotation = -1.5707964
+scale = Vector2(6, 6)
+
+[node name="Portal21" parent="Objects/Les portails" unique_id=1865394760 instance=ExtResource("1_lofo3")]
+position = Vector2(11254, 2563)
+rotation = -1.5707964
+scale = Vector2(6, 6)
+
+[node name="Portal23" parent="Objects/Les portails" unique_id=765532799 instance=ExtResource("1_lofo3")]
+position = Vector2(10772, 2643.0002)
+rotation = -1.5707964
+scale = Vector2(6, 6)
+
+[node name="Portal24" parent="Objects/Les portails" unique_id=131828827 instance=ExtResource("1_lofo3")]
+position = Vector2(9737, 3001.9998)
+rotation = -1.5707964
+scale = Vector2(5, 5)
+
+[node name="Portal20" parent="Objects/Les portails" unique_id=1346014991 instance=ExtResource("1_lofo3")]
+position = Vector2(6719.0005, 379.00024)
+rotation = -0.7853982
+scale = Vector2(4, 4)
+
+[node name="Parallax" parent="." unique_id=1942337630 instance=ExtResource("10_s3d3a")]
+z_index = -10
+
+[node name="Tiles" parent="." unique_id=1264619861 instance=ExtResource("8_yly0d")]
+position = Vector2(2, -9)
+metadata/_edit_lock_ = true
+
+[node name="PowerZone" type="Node" parent="." unique_id=557229695]
+
+[node name="SetUp_Jump" parent="PowerZone" unique_id=352091382 instance=ExtResource("10_jdv0y")]
+position = Vector2(-1622, 2624)
+scale = Vector2(2, 1)
+
+[node name="Set_up_gravity" parent="PowerZone" unique_id=1389348774 instance=ExtResource("11_l1fke")]
+position = Vector2(4693, 2635)
+scale = Vector2(3.5, 1)
+
+[node name="setup_fire" parent="PowerZone" unique_id=409573024 instance=ExtResource("12_l1fke")]
+position = Vector2(11371, 1388.0001)
+scale = Vector2(3.5, 3.5)
+
+[node name="Garde" parent="." unique_id=760195898 instance=ExtResource("16_6yxv4")]
+position = Vector2(2533, 2539)
+scale = Vector2(2, 2)
+
+[connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]

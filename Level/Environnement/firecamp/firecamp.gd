@@ -5,8 +5,8 @@ extends Node2D
 
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
-	feu_de_joie.play("default")
-	crepite.play()
+	feu_de_joie.play("default") #animation du sprite
+	crepite.play() #son feu de camp
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.

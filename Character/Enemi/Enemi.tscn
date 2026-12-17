@@ -3,37 +3,40 @@
 [ext_resource type="Script" uid="uid://ck227fewh3t54" path="res://Character/Enemi/enemi.gd" id="1_c4ruh"]
 [ext_resource type="Texture2D" uid="uid://bm7qu3u2okw32" path="res://Character/Enemi/Walk.png" id="1_q06g1"]
 
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_minbw"]
+height = 64.0
+
 [sub_resource type="AtlasTexture" id="AtlasTexture_q06g1"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(0, 60, 128, 68)
+region = Rect2(6, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_enjjy"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(128, 60, 128, 68)
+region = Rect2(134, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_6haio"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(256, 60, 128, 68)
+region = Rect2(262, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_qwbay"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(384, 60, 128, 68)
+region = Rect2(390, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ftda0"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(512, 60, 128, 68)
+region = Rect2(518, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xqcl6"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(640, 60, 128, 68)
+region = Rect2(646, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_flbjh"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(768, 60, 128, 68)
+region = Rect2(774, 64, 56, 64)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_ki8aj"]
 atlas = ExtResource("1_q06g1")
-region = Rect2(896, 60, 128, 68)
+region = Rect2(902, 64, 56, 64)
 
 [sub_resource type="SpriteFrames" id="SpriteFrames_yvqqv"]
 animations = [{
@@ -67,23 +70,20 @@ animations = [{
 "speed": 7.0
 }]
 
-[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_minbw"]
-height = 64.0
+[node name="Garde" type="Node2D" unique_id=1977936458]
 
-[node name="Garde" type="CharacterBody2D" unique_id=760195898]
+[node name="MarkerRight" type="Marker2D" parent="." unique_id=232539206]
+position = Vector2(166, 0)
+
+[node name="MarkerLeft" type="Marker2D" parent="." unique_id=808662398]
+position = Vector2(-166, 0)
+
+[node name="CharacterBody2D" type="CharacterBody2D" parent="." unique_id=260967751]
 script = ExtResource("1_c4ruh")
 
-[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2125095657]
-position = Vector2(31, -2)
-sprite_frames = SubResource("SpriteFrames_yvqqv")
-animation = &"walk"
-frame_progress = 0.048995525
-
-[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=366052632]
+[node name="CollisionShape2D" type="CollisionShape2D" parent="CharacterBody2D" unique_id=366052632]
 shape = SubResource("CapsuleShape2D_minbw")
 
-[node name="RayCastGauche" type="RayCast2D" parent="." unique_id=1129519056]
-target_position = Vector2(-66, 0)
-
-[node name="RayCastDroite" type="RayCast2D" parent="." unique_id=897012078]
-target_position = Vector2(66, 0)
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="CharacterBody2D" unique_id=2125095657]
+sprite_frames = SubResource("SpriteFrames_yvqqv")
+animation = &"walk"

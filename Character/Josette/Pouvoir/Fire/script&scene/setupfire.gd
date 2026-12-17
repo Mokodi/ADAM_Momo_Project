@@ -5,13 +5,17 @@ var josette_inzone: bool = false #est-ce que josette est dans la zone?
 
 
 func _ready() -> void:
-	super()
+	super() 
 	pouvoir_activé.connect(josette.set_can_fire)
 	
+	
 func _on_body_exited(body:Node2D) -> void:
-	if body == josette :
-		josette_inzone = false
+	if body == josette : #on vérifie que c'est josette
+		josette_inzone = false 
 		timer.stop()
+		touss.stop()
+	else:
+		return
 
 func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
 					# joueur et la zone pour accorder le pouvoir du double saut
@@ -23,18 +27,21 @@ func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le
 		josette_inzone = true
 		
 		
-		if not josette_inzone == true:
-			touss.stop()
-			timer.stop()
-			return
+		#if not josette_inzone == true:
+		#	touss.stop()
+		#	timer.stop()
+		#	return
 		
-		else:
-			touss.stop()
-			josette.set_physics_process(false)  # bloque le script de Josette
-			josette.set_process(false)
-			await death_anim()
-			pouvoir_activé.emit() 
-			josette.set_physics_process(true) # réactive le script de Josette
-			josette.set_process(true)
-			await show_power()
-			queue_free()
+func _on_timer_timeout()-> void:
+	if josette_inzone == false:
+		return
+	else:
+		touss.stop()
+		josette.set_physics_process(false)  # bloque le script de Josette
+		josette.set_process(false)
+		await death_anim()
+		pouvoir_activé.emit() 
+		josette.set_physics_process(true) # réactive le script de Josette
+		josette.set_process(true)
+		await show_power()
+		queue_free()

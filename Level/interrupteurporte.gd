@@ -12,7 +12,7 @@ func _ready() -> void:
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _on_body_entered(body:Node2D)-> void:
-	if playsound == true:
+	if playsound == true and body == josette:
 		bruit_porte.play()
 	if body == caillou:
 		Odor_open_the_door.emit()
