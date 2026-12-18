@@ -2,6 +2,8 @@ extends CharacterBody2D
 @onready var Josette: CharacterBody2D = $"."
 
 
+
+
 # Pour le déplacement:
 const SPEED: float = 300
 @export var acceleration: float = 0.3
@@ -72,6 +74,12 @@ func power_learnt(pouvoir: SetUpPowers.Power) -> bool:
 			return can_ice
 	return false
 
+
+const DEATHSCREEN = preload("uid://51te5unsl30a")
+
+func trapped()-> void:
+	get_tree().call_deferred("change_scene_to_packed", DEATHSCREEN)
+
 func _ready() -> void:
 	add_to_group("player")
 	
@@ -135,8 +143,8 @@ func _physics_process(delta: float) -> void:
 	change_animation(direction)
 	move_and_slide()
 	
+	
 	#Déplacement d'objets
-
 	for i in get_slide_collision_count():
 		var collision = get_slide_collision(i)
 		if collision.get_collider() is RigidBody2D:
