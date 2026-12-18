@@ -1,0 +1,78 @@
+[gd_scene format=3 uid="uid://dpp2gvbgpyegc"]
+
+[ext_resource type="Script" uid="uid://dr1wv5kg4syc1" path="res://Level/Environnement/cailloupower/groscaillou.gd" id="1_fq1p4"]
+[ext_resource type="Texture2D" uid="uid://dvw7x1qto4ccd" path="res://Level/Asset/Swamp Asset/3 Objects/Stones/1.png" id="1_ri0ur"]
+
+[sub_resource type="Animation" id="Animation_fq1p4"]
+resource_name = "Falling"
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(),
+"transitions": PackedFloat32Array(),
+"update": 0,
+"values": []
+}
+
+[sub_resource type="Animation" id="Animation_6ttwv"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(-4, 3)]
+}
+
+[sub_resource type="Animation" id="Animation_pogmh"]
+resource_name = "shake"
+length = 2.2
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath("Sprite2D:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = false
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.23333333, 0.36666667, 0.6333333, 0.76666665, 0.92, 1.1, 1.2666667, 1.45, 1.6, 1.73, 1.9, 2.0333333),
+"transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
+"update": 0,
+"values": [Vector2(-4, 3), Vector2(-7, 3), Vector2(5, 15), Vector2(6, -4), Vector2(5, 15), Vector2(-1, 2), Vector2(-4, 3), Vector2(5, 15), Vector2(1, 1), Vector2(5, 15), Vector2(15, -2), Vector2(5, 15), Vector2(1.1, 100)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_d46vy"]
+_data = {
+&"Falling": SubResource("Animation_fq1p4"),
+&"RESET": SubResource("Animation_6ttwv"),
+&"shake": SubResource("Animation_pogmh")
+}
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fq1p4"]
+size = Vector2(458.5, 425)
+
+[node name="Groscaillou" type="Area2D" unique_id=875127029]
+script = ExtResource("1_fq1p4")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1723244029]
+libraries/ = SubResource("AnimationLibrary_d46vy")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1655583679]
+position = Vector2(-4, 3)
+rotation = -3.1415925
+scale = Vector2(7, 7)
+texture = ExtResource("1_ri0ur")
+centered = false
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2059780226]
+position = Vector2(-224.25, -208.5)
+shape = SubResource("RectangleShape2D_fq1p4")

@@ -11,7 +11,13 @@ const SPEED: float = 300
 func change_animation(direction:float):
 	if is_on_floor() or is_on_wall():
 		if direction != 0:
-			sprite.play("Run")
+			if velocity.x != 200:
+				sprite.play("Run")
+			if velocity.x == 200:
+				sprite.play("Walk") 
+				##cette condition a été placée juste pour le tween de Josette.
+				# Je n'ai pas trouvé d'autre moyen d'effectuer une animation
+				# différente pour que le joueur comprenne qu'il se passe quelque chose.
 		else:
 			sprite.play("Idle")
 	else:
@@ -22,7 +28,7 @@ func change_animation(direction:float):
 @export var double_jump_velocity : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
-var can_double_jump : bool = true
+var can_double_jump : bool = false
 func set_double_jump() -> void:
 	can_double_jump = true
 
@@ -35,7 +41,7 @@ func set_can_fire() -> void:
 	can_fire = true
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-var can_gravity : bool = true
+var can_gravity : bool = false
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():

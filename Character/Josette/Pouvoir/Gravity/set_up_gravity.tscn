@@ -1,12 +1,16 @@
 [gd_scene format=3 uid="uid://c6ktby23d08bq"]
 
 [ext_resource type="Script" uid="uid://cbj55r2l00sak" path="res://Character/Josette/Pouvoir/Gravity/set_up_gravity.gd" id="1_qvfyw"]
+[ext_resource type="AudioStream" uid="uid://byanfrxtd0c8e" path="res://Level/Environnement/cailloupower/freesound_community-052256_cracking-earthquake-cracking-soil-cracking-stone-86770.mp3" id="2_2ei4v"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_xujqy"]
-size = Vector2(473, 49)
+size = Vector2(264.5, 49)
 
 [node name="Set_up_gravity" type="Area2D" unique_id=1389348774]
 script = ExtResource("1_qvfyw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1593990949]
 shape = SubResource("RectangleShape2D_xujqy")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=923636440]
+stream = ExtResource("2_2ei4v")
