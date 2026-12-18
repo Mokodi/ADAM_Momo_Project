@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://bfq6vwku8lstr" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.gd" id="1_bn1ei"]
 [ext_resource type="AudioStream" uid="uid://sy3rltaqprf" path="res://Level/Environnement/firecamp/cough_short.wav" id="2_u3rjt"]
+[ext_resource type="AudioStream" uid="uid://deo4abwxcybnk" path="res://Level/Environnement/firecamp/soundreality-fire-crackling-528620.mp3" id="3_vniad"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_pa8sr"]
 size = Vector2(22, 27)
@@ -21,5 +22,8 @@ autoplay = true
 wait_time = 3.0
 one_shot = true
 autostart = true
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=399968421]
+stream = ExtResource("3_vniad")
 
 [connection signal="timeout" from="Timer" to="." method="_on_timer_timeout"]

@@ -1,4 +1,5 @@
 extends Area2D
+class_name FlammeDoudoune
 
 @onready var flamme: AnimatedSprite2D = %Flamme
 @onready var groot: Area2D = $"."
