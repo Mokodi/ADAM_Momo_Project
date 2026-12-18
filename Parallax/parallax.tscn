@@ -1,11 +1,11 @@
 [gd_scene format=3 uid="uid://bp8rfw07yifhh"]
 
-[ext_resource type="Texture2D" uid="uid://c74vln4yyab2x" path="res://Parallax/hight/sky.png" id="1_q18ww"]
-[ext_resource type="Texture2D" uid="uid://c1ioh6ns7hf7w" path="res://Parallax/hight/far-mountains.png" id="2_th7v5"]
-[ext_resource type="Texture2D" uid="uid://cohwoc7httv7h" path="res://Parallax/hight/middle-mountains.png" id="3_o7fwd"]
-[ext_resource type="Texture2D" uid="uid://dmy3x1bu68l3s" path="res://Parallax/hight/far-trees.png" id="4_ec6v2"]
-[ext_resource type="Texture2D" uid="uid://dcmv4vevc0mtm" path="res://Parallax/hight/myst.png" id="5_o7fwd"]
-[ext_resource type="Texture2D" uid="uid://e3deqispqxei" path="res://Parallax/hight/near-trees.png" id="6_ec6v2"]
+[ext_resource type="Texture2D" uid="uid://c74vln4yyab2x" path="res://Parallax/asset/sky.png" id="1_q18ww"]
+[ext_resource type="Texture2D" uid="uid://c1ioh6ns7hf7w" path="res://Parallax/asset/far-mountains.png" id="2_th7v5"]
+[ext_resource type="Texture2D" uid="uid://cohwoc7httv7h" path="res://Parallax/asset/middle-mountains.png" id="3_o7fwd"]
+[ext_resource type="Texture2D" uid="uid://dmy3x1bu68l3s" path="res://Parallax/asset/far-trees.png" id="4_ec6v2"]
+[ext_resource type="Texture2D" uid="uid://dcmv4vevc0mtm" path="res://Parallax/asset/myst.png" id="5_o7fwd"]
+[ext_resource type="Texture2D" uid="uid://e3deqispqxei" path="res://Parallax/asset/near-trees.png" id="6_ec6v2"]
 
 [node name="Parallax" type="Node2D" unique_id=1792227918]
 metadata/_edit_horizontal_guides_ = [0.0]

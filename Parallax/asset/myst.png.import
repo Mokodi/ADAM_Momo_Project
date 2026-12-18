@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dcmv4vevc0mtm"
-path="res://.godot/imported/myst.png-2d394ecaf2caf7c476cf3d29ace6b787.ctex"
+path="res://.godot/imported/myst.png-fb6135252d0fb4561821127ddee5a725.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Parallax/hight/myst.png"
-dest_files=["res://.godot/imported/myst.png-2d394ecaf2caf7c476cf3d29ace6b787.ctex"]
+source_file="res://Parallax/asset/myst.png"
+dest_files=["res://.godot/imported/myst.png-fb6135252d0fb4561821127ddee5a725.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0
