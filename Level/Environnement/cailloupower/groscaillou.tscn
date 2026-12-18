@@ -5,17 +5,18 @@
 
 [sub_resource type="Animation" id="Animation_fq1p4"]
 resource_name = "Falling"
+length = 1.8333334
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
 tracks/0/path = NodePath("Sprite2D:position")
-tracks/0/interp = 1
+tracks/0/interp = 2
 tracks/0/loop_wrap = true
 tracks/0/keys = {
-"times": PackedFloat32Array(),
-"transitions": PackedFloat32Array(),
+"times": PackedFloat32Array(0, 1.6666666),
+"transitions": PackedFloat32Array(1, 1),
 "update": 0,
-"values": []
+"values": [Vector2(-4, 3), Vector2(-4, 2000)]
 }
 
 [sub_resource type="Animation" id="Animation_6ttwv"]
@@ -35,8 +36,7 @@ tracks/0/keys = {
 
 [sub_resource type="Animation" id="Animation_pogmh"]
 resource_name = "shake"
-length = 2.2
-loop_mode = 2
+length = 2.0666666
 tracks/0/type = "value"
 tracks/0/imported = false
 tracks/0/enabled = true
@@ -47,7 +47,7 @@ tracks/0/keys = {
 "times": PackedFloat32Array(0, 0.23333333, 0.36666667, 0.6333333, 0.76666665, 0.92, 1.1, 1.2666667, 1.45, 1.6, 1.73, 1.9, 2.0333333),
 "transitions": PackedFloat32Array(1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1),
 "update": 0,
-"values": [Vector2(-4, 3), Vector2(-7, 3), Vector2(5, 15), Vector2(6, -4), Vector2(5, 15), Vector2(-1, 2), Vector2(-4, 3), Vector2(5, 15), Vector2(1, 1), Vector2(5, 15), Vector2(15, -2), Vector2(5, 15), Vector2(1.1, 100)]
+"values": [Vector2(-4, 3), Vector2(-7, 3), Vector2(5, 15), Vector2(6, -4), Vector2(5, 15), Vector2(-1, 2), Vector2(-4, 3), Vector2(5, 15), Vector2(1, 1), Vector2(5, 15), Vector2(15, -2), Vector2(5, 15), Vector2(1.1, 18)]
 }
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_d46vy"]
@@ -61,6 +61,8 @@ _data = {
 size = Vector2(458.5, 425)
 
 [node name="Groscaillou" type="Area2D" unique_id=875127029]
+collision_layer = 0
+collision_mask = 0
 script = ExtResource("1_fq1p4")
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1723244029]
@@ -74,5 +76,5 @@ texture = ExtResource("1_ri0ur")
 centered = false
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=2059780226]
-position = Vector2(-224.25, -208.5)
+position = Vector2(-238, -219)
 shape = SubResource("RectangleShape2D_fq1p4")

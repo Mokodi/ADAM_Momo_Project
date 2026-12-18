@@ -10,9 +10,13 @@ func earthquake():
 	animation_rocher.play("shake")
 	await animation_rocher.animation_finished
 
+func falling():
+	var tween_final = create_tween()
+	tween_final.tween_property(groscaillou, "position", Vector2.DOWN*200, 1.5).as_relative().set_trans(Tween.TRANS_LINEAR)
+
 func descente():
 	var tween = create_tween() 
-	tween.tween_property(groscaillou, "position", Vector2.DOWN*100, 1.5).as_relative().set_trans(Tween.TRANS_LINEAR)
+	tween.tween_property(groscaillou, "position", Vector2.DOWN*50, 0.5).as_relative().set_trans(Tween.TRANS_LINEAR)
 	await tween.finished
 	
 #Pour le déplacement de Josette
@@ -22,10 +26,10 @@ var direction : float = 1
 
 func deplacement_centre():
 	josette.global_position.x += speed * direction 
-	sprite_josette.play("Walk")
-	if josette.global_position.x == 4688:
-		speed = 0
-		sprite_josette.play("Idle")
+	sprite_josette.play("Idle")
+	#if josette.global_position.x == 4573:
+	#	speed = 0
+	#	sprite_josette.play("Idle")
 
 
 	
@@ -55,15 +59,15 @@ func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le
 		await earthquake()
 		await descente()
 		await  earthquake()
+		await falling()
 		
-		#josette.set_physics_process(false)  # bloque le script de Josette
-		#josette.set_process(false)
-		#await death_anim()
-		#pouvoir_activé.emit() 
-		#josette.set_physics_process(true) # réactive le script de Josette
-		#josette.set_process(true)
-		#await show_power()
-		#queue_free()
+		#Processus habituel:
+		await death_anim()
+		pouvoir_activé.emit() 
+		josette.set_physics_process(true) # réactive le script de Josette
+		josette.set_process(true)
+		await show_power()
+		queue_free()
 		
 		
 		#puis le rocher descend et disparait de l'écran
