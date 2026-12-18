@@ -353,6 +353,7 @@ animations = [{
 height = 62.0
 
 [node name="N_Josette" type="CharacterBody2D" unique_id=1029080438 groups=["player"]]
+position = Vector2(0, 174)
 scale = Vector2(2, 2)
 collision_priority = 2.0
 floor_snap_length = 22.0

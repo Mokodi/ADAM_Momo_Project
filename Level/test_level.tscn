@@ -13,6 +13,7 @@
 [ext_resource type="PackedScene" uid="uid://c6ktby23d08bq" path="res://Character/Josette/Pouvoir/Gravity/set_up_gravity.tscn" id="11_l1fke"]
 [ext_resource type="PackedScene" uid="uid://bhposmtgmgh2r" path="res://Character/Josette/Josette.tscn" id="11_s3d3a"]
 [ext_resource type="PackedScene" uid="uid://s1mx475qi5av" path="res://Character/Josette/Pouvoir/Fire/script&scene/setupfire.tscn" id="12_l1fke"]
+[ext_resource type="PackedScene" uid="uid://31gub62w6ou5" path="res://Level/Environnement/jessappelGroot/groot.tscn" id="12_x4u2r"]
 [ext_resource type="PackedScene" uid="uid://dxqtp6pii5uv2" path="res://Character/Josette/Pouvoir/HUD/canvas_layer.tscn" id="13_cggew"]
 [ext_resource type="PackedScene" uid="uid://bk1nuxvq3p7vt" path="res://Level/Environnement/caillou_plateforme/caillou_Odor.tscn" id="13_ei6oq"]
 [ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="14_ei6oq"]
@@ -99,7 +100,7 @@ animations = [{
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(465, -167)
+position = Vector2(5981, -348)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -312,6 +313,11 @@ position = Vector2(6719.0005, 379.00024)
 rotation = -0.7853982
 scale = Vector2(4, 4)
 
+[node name="Groot" parent="Objects" unique_id=954568935 instance=ExtResource("12_x4u2r")]
+unique_name_in_owner = true
+position = Vector2(7653.0005, -339)
+scale = Vector2(3, 3)
+
 [node name="Parallax" parent="." unique_id=1942337630 instance=ExtResource("10_s3d3a")]
 z_index = -10
 position = Vector2(0, 1)
@@ -370,6 +376,18 @@ position = Vector2(115.5, 0)
 position = Vector2(-76.5, 0.5)
 
 [node name="Pause Menu" parent="." unique_id=681596542 instance=ExtResource("18_adekh")]
+
+[node name="Label" type="Label" parent="." unique_id=1938367332]
+offset_left = 4324.0
+offset_top = -445.0
+offset_right = 5345.0
+offset_bottom = -222.0
+text = "Félicitations, tu es venu à bout de ce drôle de jeu. 
+Je n'ai pas eu le temps de paufiner tous les détails, mais je compte bien y remédier! 
+
+J'espère que tu y a pris un peu de plaisir quand même ! Love sur toi, petit testeur!
+
+Tu peux donc maintenant utiliser le bouton pause \"escape\" pour quitter proprement... ou faire comme la team rocket... à toi de voir."
 
 [connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]
 

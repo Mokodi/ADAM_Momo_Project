@@ -1,0 +1,137 @@
+[gd_scene format=3 uid="uid://31gub62w6ou5"]
+
+[ext_resource type="Script" uid="uid://bry23osxckk1e" path="res://Level/Environnement/jessappelGroot/groot.gd" id="1_cc7l7"]
+[ext_resource type="Texture2D" uid="uid://bommf387xykfh" path="res://Level/Asset/Swamp Asset/3 Objects/Ridges/4.png" id="1_hsgpb"]
+[ext_resource type="Texture2D" uid="uid://bmh5ifrbj6d5r" path="res://Level/Asset/Swamp Asset/3 Objects/Ridges/5.png" id="2_g0uea"]
+[ext_resource type="Texture2D" uid="uid://pccafyjmhpju" path="res://Level/Asset/Swamp Asset/3 Objects/Ridges/1.png" id="3_cc7l7"]
+[ext_resource type="Texture2D" uid="uid://b2wcfvn3wpr72" path="res://Level/Asset/Swamp Asset/3 Objects/Ridges/3.png" id="4_bspe4"]
+[ext_resource type="Texture2D" uid="uid://27as5plexk3o" path="res://Level/Asset/Swamp Asset/3 Objects/Grass/2.png" id="6_bspe4"]
+[ext_resource type="Texture2D" uid="uid://cnja52gf1ddis" path="res://Level/Asset/Swamp Asset/3 Objects/Grass/5.png" id="7_odvv7"]
+[ext_resource type="Texture2D" uid="uid://dutf5l2ja4aau" path="res://Character/Josette/Pouvoir/Fire/asset/Group 6 - 4.png" id="8_bspe4"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_odvv7"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(0, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nsli1"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(32, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7527q"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(64, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_bca4e"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(96, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_uuwf4"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(128, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_462l3"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(160, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_7aa07"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(192, 0, 32, 48)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_m6mes"]
+atlas = ExtResource("8_bspe4")
+region = Rect2(224, 0, 32, 48)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_rnhm8"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_odvv7")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nsli1")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7527q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_bca4e")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_uuwf4")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_462l3")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_7aa07")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_m6mes")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Groot" type="Area2D" unique_id=954568935]
+position = Vector2(1, 0)
+script = ExtResource("1_cc7l7")
+
+[node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=227489258]
+position = Vector2(-9.5, 32.25)
+polygon = PackedVector2Array(-25.5, 2.75, -64.5, 9.75, -65.5, 30.75, 66.5, 30.75, 64.5, 14.75, 27.5, -31.25, -7.5, -31.25)
+
+[node name="5" type="Sprite2D" parent="." unique_id=861907920]
+position = Vector2(-2, 33)
+texture = ExtResource("2_g0uea")
+
+[node name="4" type="Sprite2D" parent="." unique_id=259571611]
+position = Vector2(2, 33)
+texture = ExtResource("1_hsgpb")
+
+[node name="1" type="Sprite2D" parent="." unique_id=295144163]
+position = Vector2(-32, 51)
+texture = ExtResource("3_cc7l7")
+
+[node name="3" type="Sprite2D" parent="." unique_id=1948661782]
+position = Vector2(3, 43)
+texture = ExtResource("4_bspe4")
+
+[node name="2" type="Sprite2D" parent="." unique_id=11810556]
+position = Vector2(-43, 56)
+texture = ExtResource("6_bspe4")
+
+[node name="6" type="Sprite2D" parent="." unique_id=1800083996]
+position = Vector2(15, 57)
+texture = ExtResource("7_odvv7")
+
+[node name="animation" type="AnimatedSprite2D" parent="." unique_id=505903404]
+position = Vector2(-2, 36)
+sprite_frames = SubResource("SpriteFrames_rnhm8")
+frame_progress = 0.82078815
+
+[node name="animation4" type="AnimatedSprite2D" parent="animation" unique_id=1722403700]
+position = Vector2(24, -23)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_rnhm8")
+frame_progress = 0.54684323
+
+[node name="animation2" type="AnimatedSprite2D" parent="animation" unique_id=753721550]
+position = Vector2(-53, 6)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_rnhm8")
+frame_progress = 0.23030148
+
+[node name="animation5" type="AnimatedSprite2D" parent="animation" unique_id=299082640]
+position = Vector2(-24, -7)
+scale = Vector2(0.25, 0.25)
+sprite_frames = SubResource("SpriteFrames_rnhm8")
+frame_progress = 0.39368537
+
+[node name="animation3" type="AnimatedSprite2D" parent="animation" unique_id=1572129065]
+position = Vector2(43, 5)
+scale = Vector2(0.5, 0.5)
+sprite_frames = SubResource("SpriteFrames_rnhm8")
+frame_progress = 0.6438811
+
+[connection signal="area_entered" from="." to="." method="_on_area_entered"]

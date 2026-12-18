@@ -1,9 +1,6 @@
 extends CharacterBody2D
 @onready var Josette: CharacterBody2D = $"."
 
-
-
-
 # Pour le déplacement:
 const SPEED: float = 300
 @export var acceleration: float = 0.3
@@ -38,7 +35,7 @@ func set_double_jump() -> void:
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/script&scene/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 @onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
-var can_fire : bool = false
+var can_fire : bool = true
 func set_can_fire() -> void:
 	can_fire = true
 
@@ -128,7 +125,8 @@ func _physics_process(delta: float) -> void:
 			else:
 				flammèche.direction = 1
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
-
+			
+	
 	# Gravity
 	if is_on_floor() or is_on_wall():
 		touch_floor = true
