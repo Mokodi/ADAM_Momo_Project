@@ -17,6 +17,7 @@
 [ext_resource type="PackedScene" uid="uid://bk1nuxvq3p7vt" path="res://Level/Environnement/caillou_plateforme/caillou_Odor.tscn" id="13_ei6oq"]
 [ext_resource type="Texture2D" uid="uid://bbgs3egx4whtc" path="res://Level/Asset/portail/Portal_sprite.png" id="14_ei6oq"]
 [ext_resource type="PackedScene" uid="uid://6js80vkforqj" path="res://Character/Enemi/Enemi.tscn" id="16_6yxv4"]
+[ext_resource type="PackedScene" uid="uid://clgfnrklks2hy" path="res://Menus/Pause/pause_menu.tscn" id="18_adekh"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ei6oq"]
 size = Vector2(319, 76)
@@ -98,7 +99,7 @@ animations = [{
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(3478, 2418)
+position = Vector2(465, -167)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -138,7 +139,7 @@ shape = SubResource("RectangleShape2D_ei6oq")
 stream = ExtResource("5_lofo3")
 
 [node name="Caillou" parent="Objects" unique_id=74472006 instance=ExtResource("13_ei6oq")]
-position = Vector2(-383, 1262)
+position = Vector2(177, 1087)
 collision_priority = 2.0
 mass = 3.5
 lock_rotation = true
@@ -367,6 +368,8 @@ position = Vector2(115.5, 0)
 
 [node name="MarkerLeft" parent="Enemis/Garde chemin court" index="1" unique_id=808662398]
 position = Vector2(-76.5, 0.5)
+
+[node name="Pause Menu" parent="." unique_id=681596542 instance=ExtResource("18_adekh")]
 
 [connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]
 

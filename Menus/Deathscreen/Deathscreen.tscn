@@ -59,5 +59,15 @@ uri = "https://www.pixilart.com/reedling"
 [node name="Clicksound" type="AudioStreamPlayer" parent="." unique_id=1283459913]
 stream = ExtResource("4_uhfyd")
 
+[node name="Label" type="Label" parent="." unique_id=404934952]
+offset_left = 885.0
+offset_top = 147.0
+offset_right = 1263.0
+offset_bottom = 214.0
+theme_override_fonts/font = ExtResource("3_ajwj4")
+theme_override_font_sizes/font_size = 35
+text = "Les gardes
+ t'ont attrapé !"
+
 [connection signal="button_down" from="HBoxContainer/Main Menu" to="." method="_on_main_menu_button_down"]
 [connection signal="button_down" from="HBoxContainer/Retry" to="." method="_on_retry_button_down"]

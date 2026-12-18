@@ -21,4 +21,4 @@ func _on_main_menu_button_down() -> void:
 func _on_retry_button_down() -> void:
 	sound_button()
 	await get_tree().create_timer(1).timeout
-	get_tree().change_scene_to_file("res://Level/level.tscn")
+	get_tree().change_scene_to_file("res://Level/test_level.tscn")
