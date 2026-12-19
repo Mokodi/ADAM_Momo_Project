@@ -40,7 +40,7 @@ func set_can_fire() -> void:
 	can_fire = true
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-@export var can_gravity : bool = false
+@export var can_gravity : bool = true
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():
@@ -49,7 +49,7 @@ func spider_cochon():
 	jump_velocity *= -1
 	double_jump_velocity *=-1
 	touch_floor = false
-	velocity.y=200*gravity.y
+	velocity.y=gravity.y
 func set_can_gravity () -> void:
 	can_gravity = true
 
@@ -137,7 +137,6 @@ func _physics_process(delta: float) -> void:
 				flammèche.direction = 1
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 			
-	
 	# Gravity
 	if is_on_floor() or is_on_wall():
 		touch_floor = true
@@ -145,7 +144,6 @@ func _physics_process(delta: float) -> void:
 		if can_gravity == true and touch_floor == true:
 			spider_cochon()
 			sprite.flip_v = (up_direction.y == 1)
-
 
 	# Ice
 	

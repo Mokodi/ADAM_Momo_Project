@@ -11,9 +11,9 @@
 metadata/_edit_horizontal_guides_ = [0.0]
 
 [node name="Background" type="Parallax2D" parent="." unique_id=1019313139]
-scale = Vector2(3, 3)
+scale = Vector2(3.6, 3.6)
 scroll_scale = Vector2(0, 0)
-scroll_offset = Vector2(0, -26)
+scroll_offset = Vector2(-1060, -101)
 repeat_size = Vector2(320, 0)
 repeat_times = 4
 

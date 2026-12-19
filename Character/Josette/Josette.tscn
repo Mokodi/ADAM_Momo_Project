@@ -362,9 +362,9 @@ script = ExtResource("1_kikfj")
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=758954399]
 position = Vector2(2.5, 32.5)
 sprite_frames = SubResource("SpriteFrames_g4v7s")
-animation = &"Walk"
+animation = &"Fire"
 autoplay = "Idle"
-frame_progress = 0.33749208
+frame_progress = 0.29674897
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1578871607]
 

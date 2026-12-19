@@ -108,13 +108,16 @@ script = ExtResource("1_yhahh")
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(674, -97)
+position = Vector2(351, -117)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
 floor_snap_length = 32.0
 acceleration = 0.4
 can_fire = false
+
+[node name="Camera2D" parent="Josette" index="1" unique_id=1578871607]
+zoom = Vector2(0.8, 0.8)
 
 [node name="HUD" parent="." unique_id=5649159 instance=ExtResource("13_cggew")]
 
@@ -330,6 +333,7 @@ scale = Vector2(3, 3)
 [node name="Parallax" parent="." unique_id=1942337630 instance=ExtResource("10_s3d3a")]
 z_index = -10
 position = Vector2(0, 1)
+metadata/_edit_lock_ = true
 
 [node name="Tiles" parent="." unique_id=1264619861 instance=ExtResource("8_yly0d")]
 position = Vector2(2, -9)

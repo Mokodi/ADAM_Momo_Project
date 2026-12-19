@@ -40,8 +40,7 @@ animations = [{
 }]
 
 [sub_resource type="CapsuleShape2D" id="CapsuleShape2D_ei6oq"]
-radius = 12.5
-height = 52.0
+radius = 6.5
 
 [node name="Portal" type="Area2D" unique_id=1467359441 groups=["portail"]]
 script = ExtResource("1_2to0o")
