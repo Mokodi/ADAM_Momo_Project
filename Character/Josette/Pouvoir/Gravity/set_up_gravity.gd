@@ -36,7 +36,7 @@ func deplacement_centre():
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	super()
-	pouvoir_activé.connect(josette.set_can_gravity)
+	power = Power.GRAVITY
 
 func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
 					# joueur et la zone pour accorder le pouvoir du double saut
@@ -63,10 +63,10 @@ func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le
 		
 		#Processus habituel:
 		await death_anim()
-		pouvoir_activé.emit() 
+		get_power()
 		josette.set_physics_process(true) # réactive le script de Josette
 		josette.set_process(true)
-		await show_power()
+		#await show_power()
 		queue_free()
 		groscaillou.queue_free()
 		

@@ -6,8 +6,7 @@ var josette_inzone: bool = false #est-ce que josette est dans la zone?
 
 func _ready() -> void:
 	super() 
-	pouvoir_activé.connect(josette.set_can_fire)
-	
+	power=Power.FIRE
 	
 func _on_body_exited(body:Node2D) -> void:
 	if body == josette : #on vérifie que c'est josette
@@ -40,8 +39,8 @@ func _on_timer_timeout()-> void:
 		josette.set_physics_process(false)  # bloque le script de Josette
 		josette.set_process(false)
 		await death_anim()
-		pouvoir_activé.emit() 
+		get_power() 
 		josette.set_physics_process(true) # réactive le script de Josette
 		josette.set_process(true)
-		await show_power()
+		#await show_power()
 		queue_free()

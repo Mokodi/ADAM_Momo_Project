@@ -5,7 +5,7 @@ extends Area2D
 @onready var josette: CharacterBody2D = get_tree().get_first_node_in_group("player")
 
 #Signal
-signal pouvoir_activé()
+signal pouvoir_activé(type_pouvoir: Power)
 
 #Pouvoir
 enum Power {DOUBLE_JUMP, FIRE, GRAVITY, COLDSNAP}
@@ -36,25 +36,25 @@ func death_anim() : #(1)
 #Il va fonctionner comme un interrupteur qui va "réveiller" le pouvoir dans le script du joueur
 
 func get_power() -> void: #(2)
-	pouvoir_activé.emit() #mettre true dans emit ?
+	pouvoir_activé.emit(power) #mettre true dans emit ?
 	#print ("le joueur obtient le pouvoir")
 	#acquiert le pouvoir dans le tableau 
 	#name_power.append(pouvoir)
 	# await?
-func show_power(): #(3) --> Cette fonction n'est plus nécessaire, puisqu'on passe désormais par le hud.
-	pass
+#func show_power(): #(3) --> Cette fonction n'est plus nécessaire, puisqu'on passe désormais par le hud.
+#	pass
 	#print("pouvoir dans le hud")
 	# supprimer les fonctions? faire qu'elles ne se répète pas // queue free? quid?
 # Called when the node enters the scene tree for the first time.
 func _ready() -> void:
 	if not body_entered.is_connected(_on_body_entered):
 		body_entered.connect(_on_body_entered)
+		pouvoir_activé.connect(josette._on_pouvoir_activé)
 	#print("zone prête")
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(_delta: float) -> void:
 	pass
 	#death_anim()
-	#get get_power(Josette, blé)
 	#show_power()
 	

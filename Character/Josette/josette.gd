@@ -23,11 +23,11 @@ func change_animation(direction:float):
 		sprite.play("Jump")
 
 # Pour le jump:
-@export var jump_velocity = -600.0
+@export var jump_velocity : float = -600.0
 @export var double_jump_velocity : float = -600
 var counter_jump : int = 0
 var max_jump : int = 1
-var can_double_jump : bool = false
+@export var can_double_jump : bool = false
 func set_double_jump() -> void:
 	can_double_jump = true
 
@@ -35,12 +35,12 @@ func set_double_jump() -> void:
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/script&scene/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 @onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
-var can_fire : bool = true
+@export var can_fire : bool = true
 func set_can_fire() -> void:
 	can_fire = true
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-var can_gravity : bool = false
+@export var can_gravity : bool = false
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():
@@ -71,6 +71,17 @@ func power_learnt(pouvoir: SetUpPowers.Power) -> bool:
 			return can_ice
 	return false
 
+# PPour l'activation des pouvoirs
+func _on_pouvoir_activé(type_pouvoir: SetUpPowers.Power) -> void:
+	match type_pouvoir:
+		SetUpPowers.Power.DOUBLE_JUMP:
+			can_double_jump = true
+		SetUpPowers.Power.FIRE:
+			can_fire = true
+		SetUpPowers.Power.GRAVITY:
+			can_gravity = true
+		SetUpPowers.Power.COLDSNAP:
+			can_ice = true
 
 const DEATHSCREEN = preload("uid://51te5unsl30a")
 

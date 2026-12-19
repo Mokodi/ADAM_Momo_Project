@@ -2,7 +2,8 @@ extends SetUpPowers
 
 func _ready() -> void:
 	super()
-	pouvoir_activé.connect(josette.set_double_jump)
+	power = Power.DOUBLE_JUMP
+	#pouvoir_activé.connect(josette.set_double_jump)
 
 func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
 					# joueur et la zone pour accorder le pouvoir du double saut
@@ -14,10 +15,10 @@ func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le
 		josette.set_physics_process(false)  # bloque le script de Josette
 		josette.set_process(false)
 		await death_anim()
-		pouvoir_activé.emit() 
+		get_power()
 		josette.set_physics_process(true) # réactive le script de Josette
 		josette.set_process(true)
-		await show_power()
+		#await show_power()
 		queue_free()
 
 	#le script utilisé à la base pour vérifier la faisabilité.
