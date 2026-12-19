@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://sdy1cbma2ldm"
-path="res://.godot/imported/stone_rumble.wav-d49a8f02411181f3c8695f319a715459.sample"
+path="res://.godot/imported/stone_rumble.wav-027398b2824e35624972493cbb6f064a.sample"
 
 [deps]
 
-source_file="res://Level Design Schémas/stone_rumble.wav"
-dest_files=["res://.godot/imported/stone_rumble.wav-d49a8f02411181f3c8695f319a715459.sample"]
+source_file="res://Level/Environnement/caillou_plateforme/stone_rumble.wav"
+dest_files=["res://.godot/imported/stone_rumble.wav-027398b2824e35624972493cbb6f064a.sample"]
 
 [params]
 
