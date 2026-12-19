@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://cdsgmjunvj0wi"]
 
+[ext_resource type="Script" uid="uid://vk8inw820auu" path="res://main.gd" id="1_cm0pq"]
 [ext_resource type="PackedScene" uid="uid://qy6bvm0g2467" path="res://Level/test_level.tscn" id="1_uu6xs"]
 [ext_resource type="PackedScene" uid="uid://bx2d4uijbubvx" path="res://Menus/MainMenu/main_menu.tscn" id="2_r0du0"]
 
 [node name="Main" type="Node2D" unique_id=297792676]
+script = ExtResource("1_cm0pq")
 
 [node name="Test" parent="." unique_id=1257542628 instance=ExtResource("1_uu6xs")]
 
