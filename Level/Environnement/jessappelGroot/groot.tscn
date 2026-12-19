@@ -8,6 +8,12 @@
 [ext_resource type="Texture2D" uid="uid://27as5plexk3o" path="res://Level/Asset/Swamp Asset/3 Objects/Grass/2.png" id="6_bspe4"]
 [ext_resource type="Texture2D" uid="uid://cnja52gf1ddis" path="res://Level/Asset/Swamp Asset/3 Objects/Grass/5.png" id="7_odvv7"]
 [ext_resource type="Texture2D" uid="uid://dutf5l2ja4aau" path="res://Character/Josette/Pouvoir/Fire/asset/Group 6 - 4.png" id="8_bspe4"]
+[ext_resource type="AudioStream" uid="uid://deo4abwxcybnk" path="res://Level/Environnement/firecamp/soundreality-fire-crackling-528620.mp3" id="9_odvv7"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_odvv7"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_odvv7"]
+size = Vector2(135, 62)
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_odvv7"]
 atlas = ExtResource("8_bspe4")
@@ -74,8 +80,15 @@ animations = [{
 }]
 
 [node name="Groot" type="Area2D" unique_id=954568935]
-position = Vector2(1, 0)
 script = ExtResource("1_cc7l7")
+
+[node name="RigidBody2D" type="RigidBody2D" parent="." unique_id=546651839]
+collision_priority = 3.0
+physics_material_override = SubResource("PhysicsMaterial_odvv7")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="RigidBody2D" unique_id=961922836]
+position = Vector2(-9.5, 33)
+shape = SubResource("RectangleShape2D_odvv7")
 
 [node name="CollisionShape2D" type="CollisionPolygon2D" parent="." unique_id=227489258]
 position = Vector2(-9.5, 32.25)
@@ -133,5 +146,8 @@ position = Vector2(43, 5)
 scale = Vector2(0.5, 0.5)
 sprite_frames = SubResource("SpriteFrames_rnhm8")
 frame_progress = 0.6438811
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="." unique_id=1095924800]
+stream = ExtResource("9_odvv7")
 
 [connection signal="area_entered" from="." to="." method="_on_area_entered"]

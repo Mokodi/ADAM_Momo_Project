@@ -3,6 +3,7 @@ class_name FlammeDoudoune
 
 @onready var flamme: AnimatedSprite2D = %Flamme
 @onready var groot: Area2D = $"."
+@onready var ecran: VisibleOnScreenNotifier2D = $VisibleOnScreenNotifier2D
 
 
 @export var speed: float = 400
@@ -12,7 +13,7 @@ var direction: int = 1
 func _ready() -> void:
 	flamme.play("Anim_flamme")
 	flamme.flip_h = (direction == -1)
-	
+	ecran.screen_exited.connect(queue_free)
 	
 # Called every frame. 'delta' is the elapsed time since the previous frame.
 func _process(delta: float) -> void:

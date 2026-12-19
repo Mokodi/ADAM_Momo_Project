@@ -2,6 +2,8 @@ extends Area2D
 @onready var flamme_doudoune: Area2D = $"."
 @onready var animation: AnimatedSprite2D = $animation
 @onready var groot: Area2D = %Groot
+
+
 @onready var crepitement: AudioStreamPlayer2D = $AudioStreamPlayer2D
 
 

@@ -68,7 +68,7 @@ func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le
 		josette.set_process(true)
 		await show_power()
 		queue_free()
-		
+		groscaillou.queue_free()
 		
 		#puis le rocher descend et disparait de l'écran
 		#déclenchement de tout le processus habituel

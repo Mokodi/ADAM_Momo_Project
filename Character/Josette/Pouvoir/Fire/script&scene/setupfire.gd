@@ -18,7 +18,7 @@ func _on_body_exited(body:Node2D) -> void:
 		return
 
 func _on_body_entered(body: Node2D) -> void: # connecte l'entrée, le 
-					# joueur et la zone pour accorder le pouvoir du double saut
+					# joueur et la zone pour accorder le pouvoir 
 	if body != josette:
 			return
 	else: 
