@@ -108,7 +108,7 @@ script = ExtResource("1_yhahh")
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(-18, 1005)
+position = Vector2(316, -67)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
