@@ -10,7 +10,7 @@ config_version=5
 
 [application]
 
-config/name="Projet Alpha"
+config/name="ADAM_Momo_Projet"
 run/main_scene="uid://bx2d4uijbubvx"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
