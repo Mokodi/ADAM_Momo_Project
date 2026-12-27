@@ -114,7 +114,6 @@ floor_stop_on_slope = false
 floor_max_angle = 0.19896753
 floor_snap_length = 32.0
 acceleration = 0.4
-can_fire = false
 
 [node name="Camera2D" parent="Josette" index="1" unique_id=1578871607]
 zoom = Vector2(0.8, 0.8)
@@ -346,7 +345,7 @@ position = Vector2(-1622, 2624)
 scale = Vector2(2, 1)
 
 [node name="Set_up_gravity" parent="PowerZone" unique_id=1389348774 node_paths=PackedStringArray("animation_rocher", "sprite_josette") instance=ExtResource("11_l1fke")]
-position = Vector2(5041, 2608)
+position = Vector2(4863, 2599)
 scale = Vector2(3.5, 1)
 animation_rocher = NodePath("../../Objects/Groscaillou/AnimationPlayer")
 sprite_josette = NodePath("../../Josette/AnimatedSprite2D")
@@ -389,7 +388,19 @@ position = Vector2(115.5, 0)
 [node name="MarkerLeft" parent="Enemis/Garde chemin court" index="1" unique_id=808662398]
 position = Vector2(-76.5, 0.5)
 
-[node name="Label" type="Label" parent="." unique_id=1938367332]
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=551536604]
+stream = SubResource("AudioStreamMP3_x275q")
+volume_db = -10.0
+autoplay = true
+
+[node name="Scènes de dialogue" type="Control" parent="." unique_id=1345281448]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="Label" type="Label" parent="Scènes de dialogue" unique_id=1938367332]
+layout_mode = 0
 offset_left = 4324.0
 offset_top = -445.0
 offset_right = 5345.0
@@ -401,10 +412,52 @@ J'espère que tu y a pris un peu de plaisir quand même ! Love sur toi, petit te
 
 Tu peux donc maintenant utiliser le bouton pause \"escape\" pour quitter proprement... ou faire comme la team rocket... à toi de voir."
 
-[node name="AudioStreamPlayer2D" type="AudioStreamPlayer" parent="." unique_id=551536604]
-stream = SubResource("AudioStreamMP3_x275q")
-volume_db = -10.0
-autoplay = true
+[node name="Label2" type="Label" parent="Scènes de dialogue" unique_id=471768412]
+layout_mode = 0
+offset_left = -1057.0
+offset_top = 2396.0
+offset_right = -620.0
+offset_bottom = 2497.0
+text = "Eh bien, on peut dire que tu tombes à pic ! 
+Ah ah ah aha ah.
+Désormais, si tu appuies deux fois sur la barre d'espace, 
+tu sauteras une deuxième fois, sans avoir touché le sol!"
+
+[node name="Label6" type="Label" parent="Scènes de dialogue" unique_id=2104496823]
+layout_mode = 0
+offset_left = 564.0
+offset_top = 2676.0
+offset_right = 903.0
+offset_bottom = 2708.0
+text = "Au loin, une grille semble s'ouvrir."
+
+[node name="Label3" type="Label" parent="Scènes de dialogue" unique_id=1576076594]
+layout_mode = 0
+offset_left = 4963.0
+offset_top = 2471.0
+offset_right = 5266.0
+offset_bottom = 2572.0
+text = "Mais pourquoi tu regardes ce rocher 
+te tomber dessus, Josette?!
+Appuie sur Z ou S pour voir le résultat !"
+
+[node name="Label5" type="Label" parent="Scènes de dialogue" unique_id=1283683420]
+layout_mode = 0
+offset_left = 7848.0
+offset_top = -330.0
+offset_right = 8122.0
+offset_bottom = -229.0
+text = "Ces arbres pourraient être brûlés... 
+pour un feu de joie?"
+
+[node name="Label4" type="Label" parent="Scènes de dialogue" unique_id=196214283]
+layout_mode = 0
+offset_left = 7130.0
+offset_top = 1956.0
+offset_right = 7595.0
+offset_bottom = 2057.0
+text = "On dirait que quelqu'un a essayé d'utiliser des portails pour 
+sortir d'ici, je devrais être prudent."
 
 [connection signal="body_exited" from="PowerZone/setup_fire" to="PowerZone/setup_fire" method="_on_body_exited"]
 

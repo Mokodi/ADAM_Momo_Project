@@ -16,7 +16,7 @@ const FLAMMEDOUDOUNE = preload("uid://laysj0l01cbj")
 const GRAVITY = preload("uid://dab573dd0htog")
 const ICECOLD = preload("uid://b3dsedjslf4a0")
 const DBL_JUMP = preload("uid://b64m38f5x0dgk")
-var Icone : Array = [FLAMMEDOUDOUNE, GRAVITY, ICECOLD, DBL_JUMP]
+#var Icone : Array = [FLAMMEDOUDOUNE, GRAVITY, ICECOLD, DBL_JUMP]
 
 
 #chaque enfant va devoir exécuter 3 comportements, on va donc faire 3 fonctions pour:

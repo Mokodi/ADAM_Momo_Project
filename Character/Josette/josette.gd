@@ -28,19 +28,16 @@ func change_animation(direction:float):
 var counter_jump : int = 0
 var max_jump : int = 1
 @export var can_double_jump : bool = false
-func set_double_jump() -> void:
-	can_double_jump = true
+
 
 #Pour les flammes doudounes ( "Brûlez mécréants !" ) 
 @onready var flamme_doudoune = preload("res://Character/Josette/Pouvoir/Fire/script&scene/flamme_doudoune.tscn")
 @onready var shooter_point : Marker2D = %Shooter_point #On crée le marqueur pour pouvoir placer le spawn de la flamme où l'on veut.
 @onready var flamme: AnimatedSprite2D = $AnimatedSprite2D
-@export var can_fire : bool = true
-func set_can_fire() -> void:
-	can_fire = true
+@export var can_fire : bool = false
 
 # Spider Cochon, Spider Cochon, il sait marcher au plafond... Oui, on parle de gravité.
-@export var can_gravity : bool = true
+@export var can_gravity : bool = false
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
 func spider_cochon():
@@ -50,8 +47,6 @@ func spider_cochon():
 	double_jump_velocity *=-1
 	touch_floor = false
 	velocity.y=gravity.y
-func set_can_gravity () -> void:
-	can_gravity = true
 
 # Ice Berk !
 var can_ice : bool = false
@@ -85,6 +80,7 @@ func _on_pouvoir_activé(type_pouvoir: SetUpPowers.Power) -> void:
 
 const DEATHSCREEN = preload("uid://51te5unsl30a")
 
+# Si Josette se fait attraper par les gardes
 func trapped()-> void:
 	get_tree().call_deferred("change_scene_to_packed", DEATHSCREEN)
 
