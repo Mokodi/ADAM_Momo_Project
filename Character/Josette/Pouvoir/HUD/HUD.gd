@@ -15,7 +15,7 @@ func _ready() -> void:
 
 
 # Called every frame. 'delta' is the elapsed time since the previous frame.
-func _process(_delta: float) -> void:
+func _process(_delta: float) -> void: #!!!!! A retirer après examen et remplacer
 	for pouvoir in icones:
 		if josette.power_learnt(pouvoir) == true:
 			icones[pouvoir].visible = true

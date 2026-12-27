@@ -2,9 +2,9 @@
 
 [ext_resource type="PackedScene" uid="uid://c0887kaqe5kmx" path="res://Level/Environnement/portail/portail.tscn" id="1_lofo3"]
 [ext_resource type="Script" uid="uid://cbgqcxvjigarv" path="res://Level/test_level.gd" id="1_yhahh"]
-[ext_resource type="Script" uid="uid://cenej4uvkxdha" path="res://Level/interrupteurporte.gd" id="3_cggew"]
+[ext_resource type="Script" uid="uid://cenej4uvkxdha" path="res://Level/Environnement/Porte/interrupteurporte.gd" id="3_cggew"]
 [ext_resource type="PackedScene" uid="uid://cqfocuuw02xp8" path="res://Level/Environnement/Porte/porte.tscn" id="5_ei6oq"]
-[ext_resource type="AudioStream" uid="uid://cp5ndwvpsykv1" path="res://Level Design Schémas/stone_push_medium.wav" id="5_lofo3"]
+[ext_resource type="AudioStream" uid="uid://cp5ndwvpsykv1" path="res://Level/Environnement/caillou_plateforme/stone_push_medium.wav" id="5_lofo3"]
 [ext_resource type="Texture2D" uid="uid://bruf6emq01n63" path="res://Level/Asset/Swamp Asset/4 Animated objects/Flag.png" id="8_g1ltl"]
 [ext_resource type="PackedScene" uid="uid://cuvoxsmwwqihd" path="res://Level/tiles.tscn" id="8_yly0d"]
 [ext_resource type="PackedScene" uid="uid://saxfvwbahqki" path="res://Level/Environnement/firecamp/firecamp.tscn" id="9_jdv0y"]

@@ -3,12 +3,12 @@
 importer="wav"
 type="AudioStreamWAV"
 uid="uid://cp5ndwvpsykv1"
-path="res://.godot/imported/stone_push_medium.wav-1beef092ba20ca1929fd93849ef92ce1.sample"
+path="res://.godot/imported/stone_push_medium.wav-1a3c33fcef5eed432d844faca7301954.sample"
 
 [deps]
 
-source_file="res://Level Design Schémas/stone_push_medium.wav"
-dest_files=["res://.godot/imported/stone_push_medium.wav-1beef092ba20ca1929fd93849ef92ce1.sample"]
+source_file="res://Level/Environnement/caillou_plateforme/stone_push_medium.wav"
+dest_files=["res://.godot/imported/stone_push_medium.wav-1a3c33fcef5eed432d844faca7301954.sample"]
 
 [params]
 

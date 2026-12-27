@@ -1,4 +1,4 @@
-[gd_scene format=4 uid="uid://4kcjdfe61wqm"]
+[gd_scene format=4 uid="uid://w5or8fjafq8x"]
 
 [ext_resource type="PackedScene" uid="uid://clgfnrklks2hy" path="res://Menus/Pause/pause_menu.tscn" id="1_o6mkr"]
 [ext_resource type="Texture2D" uid="uid://ywk7gmg5jtbf" path="res://Level/Asset/DarkForest/env_trees.png" id="2_22cqp"]

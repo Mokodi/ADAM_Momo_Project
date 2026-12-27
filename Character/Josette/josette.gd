@@ -12,11 +12,12 @@ func change_animation(direction:float):
 		if direction != 0:
 			if velocity.x != 200:
 				sprite.play("Run")
-			if velocity.x == 200:
+			elif velocity.x == 200:
 				sprite.play("Walk") 
-				##cette condition a été placée juste pour le tween de Josette.
+				#cette condition a été placée juste pour le tween de Josette.
 				# Je n'ai pas trouvé d'autre moyen d'effectuer une animation
-				# différente pour que le joueur comprenne qu'il se passe quelque chose.
+				# différente pour que le joueur comprenne qu'il se passe quelque chose. 
+				#Bug à résoudre: tween à retravailler
 		else:
 			sprite.play("Idle")
 	else:
@@ -40,7 +41,7 @@ var max_jump : int = 1
 @export var can_gravity : bool = false
 var gravity : Vector2 = Vector2(0, 1)
 var touch_floor : bool = true
-func spider_cochon():
+func spider_cochon(): #permet l'inversion gravitationnelle
 	gravity *= -1
 	up_direction *= -1
 	jump_velocity *= -1
@@ -66,7 +67,7 @@ func power_learnt(pouvoir: SetUpPowers.Power) -> bool:
 			return can_ice
 	return false
 
-# PPour l'activation des pouvoirs
+# Pour l'activation des pouvoirs au joueur.
 func _on_pouvoir_activé(type_pouvoir: SetUpPowers.Power) -> void:
 	match type_pouvoir:
 		SetUpPowers.Power.DOUBLE_JUMP:
@@ -88,7 +89,7 @@ func _ready() -> void:
 	add_to_group("player")
 	
 func _physics_process(delta: float) -> void:
-	# Gravité:
+	# Gravité de base du jeu:
 	if not is_on_floor():
 		velocity += get_gravity() * gravity * delta 
 
@@ -134,20 +135,21 @@ func _physics_process(delta: float) -> void:
 			owner.add_child(flammèche) #Ici, on dit au jeu d'ajouter une flamme au noeud parent, pour éviter de n'avoir qu'une seule flamme acollée au joueur
 			
 	# Gravity
-	if is_on_floor() or is_on_wall():
-		touch_floor = true
+	if is_on_floor() or is_on_wall(): #is_on_wall déclenche du coup sur les murs totalemement perpendiculaire au sol. Solution devra être trouvée pour contrer ça. Mais pour l'instant, nécessaire pour le niveau avec les portails où Josette glissent sur le sol en pente.
+		touch_floor = true #On oblige le joueur a touché le sol pour pouvoir réutiliser le pouvoir et l'empêcher de voler en continu grâce à l'inversion gravtiationnelle.
 	if Input.is_action_just_pressed("Gravity"):
 		if can_gravity == true and touch_floor == true:
 			spider_cochon()
 			sprite.flip_v = (up_direction.y == 1)
 
-	# Ice
+	# Ice Berk
+	# pour plus tard
 	
-	change_animation(direction)
+	change_animation(direction) #Change l'animation du sprite en fonciton de l'action que le joueur est en train de réaliser
 	move_and_slide()
 	
 	
-	#Déplacement d'objets
+	#Déplacement d'objets --- le caillou qui active l'interrupteur
 	for i in get_slide_collision_count():
 		var collision = get_slide_collision(i)
 		if collision.get_collider() is RigidBody2D:
