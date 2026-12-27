@@ -18,8 +18,6 @@ const GRAVITY = preload("uid://dab573dd0htog")
 const ICECOLD = preload("uid://b3dsedjslf4a0")
 const DBL_JUMP = preload("uid://b64m38f5x0dgk")
 
-
-
 #chaque enfant va devoir exécuter 3 comportements, on va donc faire 3 fonctions pour:
 #(1) jouer l'animation de mort
 #(2) permettre l'acquisition du pouvoir 
@@ -36,7 +34,7 @@ func death_anim() : #(1)
 
 func get_power() -> void: #(2)
 	pouvoir_activé.emit(power)
-	#acquiert le pouvoir dans le tableau 
+	#acquiert le pouvoir dans l'enum
 	
 #func show_power(): #(3) --> Cette fonction n'est plus nécessaire, puisqu'on passe désormais par le hud.
 #	pass

@@ -12,7 +12,7 @@ func _on_body_exited(body:Node2D) -> void:
 	if body == josette : #on vérifie que c'est josette
 		josette_inzone = false 
 		timer.stop()
-		touss.stop()
+		touss.stop() #le loop ne fonctionne pas. à régler.
 	else:
 		return
 

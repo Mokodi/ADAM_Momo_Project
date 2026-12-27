@@ -108,7 +108,7 @@ script = ExtResource("1_yhahh")
 [node name="Josette" parent="." unique_id=1029080438 instance=ExtResource("11_s3d3a")]
 unique_name_in_owner = true
 z_index = 1
-position = Vector2(351, -117)
+position = Vector2(-18, 1005)
 collision_priority = 4.0
 floor_stop_on_slope = false
 floor_max_angle = 0.19896753
@@ -148,6 +148,7 @@ position = Vector2(168.5, 50)
 shape = SubResource("RectangleShape2D_ei6oq")
 
 [node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="Objects/interrupteurporte" unique_id=692417751]
+position = Vector2(-106, 720)
 stream = ExtResource("5_lofo3")
 
 [node name="Caillou" parent="Objects" unique_id=74472006 instance=ExtResource("13_ei6oq")]
@@ -394,6 +395,7 @@ volume_db = -10.0
 autoplay = true
 
 [node name="Scènes de dialogue" type="Control" parent="." unique_id=1345281448]
+visible = false
 layout_mode = 3
 anchors_preset = 0
 offset_right = 40.0
